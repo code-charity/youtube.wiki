@@ -1,0 +1,1 @@
+Archive: [Stable](https://crx.dam.io/ext/bnomihfieiccainjcjblhegjgglakjdd.html), [Beta](https://crx.dam.io/ext/lodjfjlkodalimdjgncejhkadjhacgki.html)
