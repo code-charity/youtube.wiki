@@ -1,0 +1,5 @@
+* [English](https://github.com/ImprovedTube/ImprovedTube/blob/master/_locales/en/messages.json) by [ImprovedTube](https://github.com/ImprovedTube)
+* [Deutsch](https://github.com/ImprovedTube/ImprovedTube/blob/master/_locales/de/messages.json) by [ImprovedTube](https://github.com/ImprovedTube)
+* [Dutch](https://github.com/ImprovedTube/ImprovedTube/tree/master/_locales/nl) by [Heimen Stoffels](https://github.com/Vistaus)
+* [Português (Brasil)](https://github.com/ImprovedTube/ImprovedTube/tree/master/_locales/pt_BR) by [Mike-Correa](https://github.com/Mike-Correa)
+* [Русский](https://github.com/ImprovedTube/ImprovedTube/tree/master/_locales/ru) by [ImprovedTube](https://github.com/ImprovedTube)/[Victor Savinov](https://github.com/victor-savinov)
