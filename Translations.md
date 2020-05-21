@@ -1,9 +1,19 @@
-* [English](https://github.com/ImprovedTube/ImprovedTube/blob/master/_locales/en/messages.json) by [ImprovedTube](https://github.com/ImprovedTube)
-* [Español](https://github.com/ImprovedTube/ImprovedTube/blob/master/_locales/es/messages.json) by [Kioraga (Daniel)](https://github.com/Kioraga)
-* [Deutsch](https://github.com/ImprovedTube/ImprovedTube/blob/master/_locales/de/messages.json) by [ImprovedTube](https://github.com/ImprovedTube)
-* [Dutch](https://github.com/ImprovedTube/ImprovedTube/blob/master/_locales/nl/messages.json) by [Heimen Stoffels](https://github.com/Vistaus)
-* [Français](https://github.com/ImprovedTube/ImprovedTube/blob/master/_locales/fr/messages.json) by [Leghort](https://github.com/leghort)
-* [Português (Brasil)](https://github.com/ImprovedTube/ImprovedTube/blob/master/_locales/pt_BR/messages.json) by [Mike-Correa](https://github.com/Mike-Correa), [dthiago (dthiago83)](https://github.com/dthiago)
-* [Русский](https://github.com/ImprovedTube/ImprovedTube/blob/master/_locales/ru/messages.json) by [ImprovedTube](https://github.com/ImprovedTube)/[Victor Savinov](https://github.com/victor-savinov)
-* [中文 (简体)](https://github.com/ImprovedTube/ImprovedTube/blob/master/_locales/zh_CN/messages.json) by [niceRAM](https://github.com/niceRAM)
-* [中文 (繁體)](https://github.com/ImprovedTube/ImprovedTube/blob/master/_locales/zh_TW/messages.json) by [water903](https://github.com/water903)
+## How to contribute
+
+1. [Sign up for GitHub](https://github.com/join).
+2. Click on the **Fork** button in the top-right corner of the [page](https://github.com/ImprovedTube/ImprovedTube).
+![preview](https://github.com/ImprovedTube/ImprovedTube/blob/master/assets/wiki/translations/0.png)
+3. Open the forked repository `https://github.com/<YourUserName>/ImprovedTube/_locales` (replace `<YourUserName>` with your username). Here you can find folders named by [language codes](https://github.com/ImprovedTube/ImprovedTube/wiki/Language-codes).
+![preview](https://github.com/ImprovedTube/ImprovedTube/blob/master/assets/wiki/translations/1.png)
+4. Click the **Create new file** button.
+![preview](https://github.com/ImprovedTube/ImprovedTube/blob/master/assets/wiki/translations/2.png)
+5. Paste `<YourLanguageCode>/messages.json` into the text field (replace `<YourLanguageCode>` with your [language code](https://github.com/ImprovedTube/ImprovedTube/wiki/Language-codes)).
+![preview](https://github.com/ImprovedTube/ImprovedTube/blob/master/assets/wiki/translations/3.png)
+6. Copy text from the [file](https://github.com/ImprovedTube/ImprovedTube/blob/master/_locales/en/messages.json) and paste it into the editor from step 5, then translate the text.
+![preview](https://github.com/ImprovedTube/ImprovedTube/blob/master/assets/wiki/translations/4.png)
+7. Scroll down the page and click the **Commit new file** button.
+![preview](https://github.com/ImprovedTube/ImprovedTube/blob/master/assets/wiki/translations/5.png)
+8. Go to the home page of your repository `https://github.com/<YourUserName>/ImprovedTube` and click the **New pull request** button.
+![preview](https://github.com/ImprovedTube/ImprovedTube/blob/master/assets/wiki/translations/6.png)
+9. Click the **Create pull request** button.
+![preview](https://github.com/ImprovedTube/ImprovedTube/blob/master/assets/wiki/translations/7.png)
