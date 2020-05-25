@@ -1,5 +1,3 @@
-## How to contribute
-
 1. [Sign up for GitHub](https://github.com/join).
 2. Click on the **Fork** button in the top-right corner of the [page](https://github.com/ImprovedTube/ImprovedTube).
 ![preview](https://github.com/ImprovedTube/ImprovedTube/blob/master/assets/wiki/translations/0.png)  
