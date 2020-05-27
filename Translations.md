@@ -1,11 +1,10 @@
 - At doubt what exactly something means: Search it inside the ImprovedTube extension, try to make sure what its good for. 
 - Note your translation can't always be much longer than the english to fit the space. 
-- If something is almost impossible to translate, then keep the english Version 
+- If something is almost impossible to translate, then keep the english version 
   (or add attempted translations in parentheses)
 - Please add a note about what is difficult and what you skipped 
   
-Step-by-Step (for Newbies:)
-
+## Step-by-Step / Newbies
 1. [Sign up for GitHub](https://github.com/join).
 
 2. Click on the **Fork** button in the top-right corner of the [page](https://github.com/ImprovedTube/ImprovedTube).
@@ -30,5 +29,3 @@ Step-by-Step (for Newbies:)
   
 9. Click the **Create pull request** button.
 ![preview](https://github.com/ImprovedTube/ImprovedTube/blob/master/assets/wiki/translations/7.png)
-
-
