@@ -1,4 +1,4 @@
-- At doubt what exactly something means: Search it inside the ImprovedTube extension, try to make sure what its good for. 
+- At doubt what exactly something means: Search it inside the ImprovedTube extension, try to be sure what the purpose is.
 - Note your translation can't always be much longer than the english to fit the space. 
 - If something is almost impossible to translate, then keep the english version 
   (or add attempted translations in parentheses)
