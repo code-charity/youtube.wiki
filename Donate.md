@@ -1,21 +1,16 @@
-We are volunteers. ImprovedTube is made out of love for our users. Your happiness is the currency of our hearts.
-
-We dare to keep ImprovedTube open-source and free, despite it is still a lot of work, that won't stop while YouTube releases updates.
+We are volunteers. ImprovedTube is made out of love for our users. Your happiness is the currency of our hearts.  We dare to keep ImprovedTube open-source and free, despite it is still a lot of work, that won't stop while YouTube releases updates.
 
 ***
-
 # Bitcoin
-15mFjkPEZjBctKz6Qg3nKz5tEcYDd7pLeF
-
+144kqL6nGEQtVL3QCdADY4EtduZ95Vu1pL
 # Ethereum
-0x3145C12A0cE4adD9587b85cbbbA89b46d7611ade
-
+0xf6E03Ffa6B04c972C45c91D6Bc449Be81E1C527c
 # Stellar
-GCCYCKYWRVJQN4VCGUQ6XYTF33HJPVEY7AO6SG7KPWPFIR4E7VWUADS7
-
+GC25BRDKV5HIJX4IZJXFNKG5PWEPZX56NZKTDJ5YCR4O6YY7Y3M2JL65
 # BitcoinCash
-qq6r7xmcksk7ujf80xmpe8h4c9ukt0r9qgsqksepva
-
+qqseudey582dz72l23nspw0ch8ezlgty25jpqjdkun
+# USD Digitial
+0xf6E03Ffa6B04c972C45c91D6Bc449Be81E1C527c
 ***
 
 You can dedicate your tip to your wish for a new (or existing) feature, that you would like to see high(er) on our to-do list. Your donation will motivate us and pay some of our work.
