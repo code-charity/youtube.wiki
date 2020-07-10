@@ -9,8 +9,6 @@ We are volunteers. ImprovedTube is made out of love for our users. Your happines
 GC25BRDKV5HIJX4IZJXFNKG5PWEPZX56NZKTDJ5YCR4O6YY7Y3M2JL65
 # BitcoinCash
 qqseudey582dz72l23nspw0ch8ezlgty25jpqjdkun
-# USD Digitial
-0xf6E03Ffa6B04c972C45c91D6Bc449Be81E1C527c
 ***
 
 You can dedicate your tip to your wish for a new (or existing) feature, that you would like to see high(er) on our to-do list. Your donation will motivate us and pay some of our work.
