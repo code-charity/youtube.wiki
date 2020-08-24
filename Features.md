@@ -1,71 +1,56 @@
+**Player / Playback features:**
+* Video Quality
+* Auto-Fullscreen
+* Fixed Volume or * Disallow Loudness Normalization
+* Fixed Playback Speed
+
+* "Repeat" button for Player
+* "Screenshot" button for Player
+* "Popup Player" button for Player  or PIP Picture in picture player
+* "Rotate Video" button for Player
+
+* Forced H.264 Video Codec (speed up)
+* Video Autoplay Off
+* Ads only on Subscribed Channels / * Disallow ads inside player
+* Disable 60fps
+* Disable Subtitles
+* Up Next Autoplay Off
+* Mini Player
+
+**Player Appearance:**
+* Player Size
+* Forced Theater Mode
+* Player Color (timeline/progresbar)
+* Transparent Background
+* Header style  * Monochrome YouTube Logo
+* Hide Cards, Endscreen, Annotations
+
+**Video Page Appearance**
+* Hide Related Videos, Details, Views, Likes or change their styles
+* Show video age
+* Show channel video count
+* Change style of "Description", "Comments", "Footer", "Livechat", "Playlist" and "Related videos"
+
+**Themes:**
+* "Plain"  * "Desert" 
+* "Dawn"  * "Sunset"  * "Night" * "Black" 
+
 **General:**
-* Night Mode
-  * Dark Theme
-  * Bluelight
-  * Dim
-  * Schedule
-* Default Home Page
-* YouTube Version
-* Hide "Scroll for details"
+* Night Mode Schedule
+  * Bluelight filter * Dark Theme  * Dim Filter
+* Set Youtube Home Page
+* YouTube Legacy (old Version)
+* Disable "Scroll for details"
 * "Scroll to top" button
 * Prevent Closing YouTube
 * Squared User Images
-* Hide Moving Thumbnails
+* Disable Moving Thumbnails
 * HD Thumbnail
-
-**Appearance:**
-* Header style
-* Improve YouTube Logo
-* Hide Annotations
-* Hide Cards
-* Player Size
-* Forced Theater Mode
-* Player Color
-* Transparent Background
-* Hide Endscreen
-* Hide Details
-* "Views count" style
-* "Likes" style
-* How long ago the video was uploaded
-* Show channel videos count
-* "Description" style
-* "Comments" style
-* "Footer" style
-* "Livechat" style
-* "Playlist" style
-* "Related videos" style
-
-**Themes:**
-* "Night"
-* "Dawn"
-* "Sunset"
-* "Desert"
-* "Plain"
-* "Black"
-
-**Player:**
-* Video Quality
-* Volume
-* Video Autoplay
-* Auto-Fullscreen
-* Disallow 60fps
-* Disallow Subtitles
-* Disallow Loudness Normalization
-* Playback Speed
-* Forced H.264 Video Codec
-* Up Next Autoplay
-* Mini Player
-* Disallow ads on videos
-* Ads only on Subscribed Channels
-* "Repeat" button for Player
-* "Popup Player" button for Player
-* "Rotate Video" button for Player
-* "Screenshot" button for Player
 
 **Playlists:**
 * Autoplay
 * Reverse
-* Repear
+* Repeat
 * Shuffle
 
 **Channels:**
@@ -73,7 +58,7 @@
 * Trailer Autoplay
 * Hide Featured Content
 
-**Shortcuts:**
+**Set Shortcuts / Hotkeys for:**
 <ul>
 <li>Picture-in-Picture</li>
 <li>Video Quality</li>
@@ -95,4 +80,6 @@
 </ul>
 
 **Volume Mixer:**
-* Change volume for tabs
+* Set different volume for each Youtube tab 
+
+
