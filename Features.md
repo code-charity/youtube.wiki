@@ -33,8 +33,7 @@
 * Change style of "Description", "Comments", "Footer", "Livechat", "Playlist" and "Related videos"
 
 **Themes:**
-* "Plain"  * "Desert" 
-* "Dawn"  * "Sunset"  * "Night" * "Black" 
+* "Black", "Plain", "Desert",  "Dawn", "Sunset", "Night"  
 
 **General:**
 * Night Mode Schedule
