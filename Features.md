@@ -1,17 +1,18 @@
 **Player / Playback features:**
 * Video Quality
 * Auto-Fullscreen
-* Fixed Volume or * Disallow Loudness Normalization
+* Fixed Volume  or  disallow Loudness Normalization
 * Fixed Playback Speed
 
 * "Repeat" button for Player
 * "Screenshot" button for Player
-* "Popup Player" button for Player  or PIP Picture in picture player
+* "Popup Player" button for Player  or  PIP Picture in picture player
 * "Rotate Video" button for Player
 
 * Forced H.264 Video Codec (speed up)
 * Video Autoplay Off
-* Ads only on Subscribed Channels / * Disallow ads inside player
+* Ads only on Subscribed Channels
+* Disallow ads inside player
 * Disable 60fps
 * Disable Subtitles
 * Up Next Autoplay Off
