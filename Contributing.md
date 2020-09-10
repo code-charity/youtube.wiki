@@ -1,3 +1,5 @@
+## Contributing as a Non-Programmer
+
 ### Testing
 You can help us by logging any [issues](https://github.com/ImprovedTube/ImprovedTube/issues) you find. As a small team, prioritization is critical, so knowing which issues are impactful for many users can help us with that prioritization.
 
