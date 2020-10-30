@@ -23,7 +23,8 @@
 ![preview](https://github.com/ImprovedTube/ImprovedTube/blob/master/assets/wiki/translations/4.png)  
   
 7. Scroll down the page and click the **Commit new file** button.
-![preview](https://github.com/ImprovedTube/ImprovedTube/blob/master/assets/wiki/translations/5.png)
+![preview](https://github.com/ImprovedTube/ImprovedTube/blob/master/assets/wiki/translations/5.png)<br>  (- You can also edit the "readme.md"-file to add your name and date of translation to the credits list)
+
 8. Go to the home page of your repository `https://github.com/<YourUserName>/ImprovedTube` and click the **New pull request** button.
 ![preview](https://github.com/ImprovedTube/ImprovedTube/blob/master/assets/wiki/translations/6.png)  
   
