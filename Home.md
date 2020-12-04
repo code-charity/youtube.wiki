@@ -31,7 +31,7 @@ Some main features of ImrovedTube includes :
 
 - Volume Mixer
   
-_For a complete list of features please visit [Features](https://) page._
+_For a complete list of features please visit [Features](https://github.com/ImprovedTube/YouTube/wiki/Features) page._
   
 ## Installation :
  ##### Browsers support
@@ -45,7 +45,7 @@ _For a complete list of features please visit [Features](https://) page._
  - Stable version : [![Chrome Web Store](https://img.shields.io/chrome-web-store/v/bnomihfieiccainjcjblhegjgglakjdd?style=flat-square)](https://chrome.google.com/webstore/detail/improve-youtube-open-sour/bnomihfieiccainjcjblhegjgglakjdd)
  - Beta version : [![Chrome Web Store](https://img.shields.io/chrome-web-store/v/lodjfjlkodalimdjgncejhkadjhacgki?style=flat-square)](https://chrome.google.com/webstore/detail/improve-youtube-open-sour/lodjfjlkodalimdjgncejhkadjhacgki)
   
-- For Firefox browser and git version installation on chromium based browsers, follow this [guide](#) .
+- For Firefox browser and git version installation on chromium based browsers, follow [Installation Guide](https://github.com/ImprovedTube/YouTube/wiki/Installation-Guide) page.
     
 ## Translation :
     
