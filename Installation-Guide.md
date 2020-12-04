@@ -1,0 +1,1 @@
+### A page that will be having a complete guide for installing the extensions on various forums
