@@ -31,7 +31,7 @@ Some main features of ImrovedTube includes :
 
 - Volume Mixer
   
-_For a complete list of features please visit [Features](https://github.com/ImprovedTube/YouTube/wiki/Features) page._
+_For a complete list of features please visit [features](https://github.com/ImprovedTube/YouTube/wiki/Features) page._
   
 ## Installation :
  ##### Browsers support
@@ -49,7 +49,7 @@ _For a complete list of features please visit [Features](https://github.com/Impr
     
 ## Translation :
     
-_**ImprovedTube** is also available in many other languages,for other languages please visit [Translations]() page._
+_**ImprovedTube** is also available in many other languages,for other languages please visit [Translated Versions](https://github.com/ImprovedTube/YouTube/wiki/Translated-Versions) page._
         
         
   
