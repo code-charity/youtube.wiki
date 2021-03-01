@@ -1,8 +1,8 @@
-## (Installing from Browser Extension Stores:
-1. Go to your Browser extension store 
-2. Search for `Improve Youtube` 
-3. Click add extension to browser
-4. You are ready to go  )
+### _(Installing from Browser Extension Stores:)_
+1. _Go to your Browser extension store_
+2. _Search for `Improve Youtube`_
+3. _Click add extension to browser_
+4. _You are ready to go_
 
 ## 🔧 Install from source
 
