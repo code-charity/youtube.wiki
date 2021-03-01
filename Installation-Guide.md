@@ -1,8 +1,8 @@
-_## Installing from Browser Extension Stores :_
-_1. Go to your Browser extension store  _
-_2. Search for `Improve Youtube` _
-_3. Click add extension to browser_
-_4. You are ready to go_
+## Installing from Browser Extension Stores :
+1. Go to your Browser extension store 
+2. Search for `Improve Youtube` 
+3. Click add extension to browser
+4. You are ready to go
 
 ![GitHub release (latest stable release)](https://img.shields.io/badge/Stable-3.110-yellowgreen)
 ![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/v/release/improvedtube/youtube?include_prereleases&label=Latest%20beta%20)
