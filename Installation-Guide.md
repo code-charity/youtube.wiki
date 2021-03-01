@@ -25,4 +25,4 @@ include_prereleases&label=Latest%20beta%20)
 - **[Safari](https://github.com/code4charity/YouTube-Extension/issues/494#issuecomment-675098753)**
 
 ![GitHub release (latest stable release)](https://img.shields.io/badge/Stable-3.110-yellowgreen)
-![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/v/release/improvedtube/youtube?
+![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/v/release/improvedtube/youtube)
