@@ -1,25 +1,24 @@
-## Installing from Browser Extension Stores :
-1. Go to your Browser extension store
-2. Search for `Improved Youtube` 
-3. Click add extension to browser
-4. You are ready to go
+_## Installing from Browser Extension Stores :_
+_1. Go to your Browser extension store  _
+_2. Search for `Improve Youtube` _
+_3. Click add extension to browser_
+_4. You are ready to go_
 
-
-## Install from source :
 ![GitHub release (latest stable release)](https://img.shields.io/badge/Stable-3.110-yellowgreen)
 ![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/v/release/improvedtube/youtube?include_prereleases&label=Latest%20beta%20)
+## 🔧 Install from source
 
-### Chromium / Brave / Vivaldi / Chrome and other
-1. Download & unzip [latest release](https://github.com/ImprovedTube/YouTube/releases)
-2. Open Extensions (chrome://extensions/) page in your browser
-3. Activate "Developer mode"
-4. Click on "Load unpacked" button
-5. Select unzipped folder
+1. Download & extract the [latest release](https://github.com/ImprovedTube/ImprovedTube/releases/latest)  *(or download the repo & run the build.py!)*
 
-### Firefox / Waterfox / GNUzilla and IceCat and other
-1. Download & unzip [latest release](https://github.com/ImprovedTube/YouTube/releases)
-2. Open Add-ons page (about:addons) in your browser
-3. Click on "Extensions" tab
-4. Click on "Debug Add-ons" (about:debugging#/runtime/this-firefox)
-5. Click on "Load Temporary Add-on…"
-6. Select "manifest.json" file from unzipped folder
+ -  **Chromium[ ](https://github.com/chromium/chromium) / Brave[ ](https://github.com/brave/brave) / Vivaldi / ...**
+   2. Go to your Browser's Extensions page (*chrome://extensions/*) 
+   3. Activate "Developer mode"
+   4. Click the "Load unpacked" button <br>
+      & Select the extracted folder
+
+ -  **Firefox[ ](https://github.com/mozilla)/ LibreWolf[ ](https://librewolf-community.gitlab.io/)/ Waterfox[ ](https://github.com/MrAlex94/Waterfox)/ GNUzilla / IceCat**
+   2. Go to Add-ons (*about:addons*) 
+   3. Click on "Extensions" tab
+   4. Click on "Debug Add-ons" (*about:debugging#/runtime/this-firefox*)
+   5. Click on "Load Temporary Add-on…"
+   6. Select the "manifest.json" file from unzipped folder
