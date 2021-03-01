@@ -1,10 +1,9 @@
-## Installing from Browser Extension Stores :
+## (Installing from Browser Extension Stores:
 1. Go to your Browser extension store 
 2. Search for `Improve Youtube` 
 3. Click add extension to browser
-4. You are ready to go
+4. You are ready to go  )
 
-include_prereleases&label=Latest%20beta%20)
 ## 🔧 Install from source
 
 1. Download & extract the [latest release](https://github.com/ImprovedTube/ImprovedTube/releases/latest)  *(or download the repo & run the build.py!)*
@@ -25,4 +24,4 @@ include_prereleases&label=Latest%20beta%20)
 - **[Safari](https://github.com/code4charity/YouTube-Extension/issues/494#issuecomment-675098753)**
 
 ![GitHub release (latest stable release)](https://img.shields.io/badge/Stable-3.110-yellowgreen)
-![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/v/release/improvedtube/youtube)
+![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/v/release/improvedtube/youtube?include_prereleases&label=Latest%20beta%20)
