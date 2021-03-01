@@ -9,13 +9,13 @@ include_prereleases&label=Latest%20beta%20)
 
 1. Download & extract the [latest release](https://github.com/ImprovedTube/ImprovedTube/releases/latest)  *(or download the repo & run the build.py!)*
 
--  **Chromium[ ](https://github.com/chromium/chromium) / Brave[ ](https://github.com/brave/brave) / Vivaldi / ...**
+ -  **Chromium[ ](https://github.com/chromium/chromium) / Brave[ ](https://github.com/brave/brave) / Vivaldi / ...**
    2. Go to your Browser's Extensions page (*chrome://extensions/*) 
    3. Activate "Developer mode"
    4. Click the "Load unpacked" button <br>
       & Select the extracted folder
 
--  **Firefox[ ](https://github.com/mozilla)/ LibreWolf[ ](https://librewolf-community.gitlab.io/)/ Waterfox[ ](https://github.com/MrAlex94/Waterfox)/ GNUzilla / IceCat**
+ -  **Firefox[ ](https://github.com/mozilla)/ LibreWolf[ ](https://librewolf-community.gitlab.io/)/ Waterfox[ ](https://github.com/MrAlex94/Waterfox)/ GNUzilla / IceCat**
    2. Go to Add-ons (*about:addons*) 
    3. Click on "Extensions" tab
    4. Click on "Debug Add-ons" (*about:debugging#/runtime/this-firefox*)
