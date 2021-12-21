@@ -9,5 +9,5 @@
 6. Click 'create credentials > API-Key'  to copy your key ('AIza_____________________________________')
 
 ⚠️ Currently (only) needed for 2 ImprovedTube features:  Video's Age,  Channel's Sum of Videos
-Hopefully YouTube will give us unlimited quota for these simple features in future
-May always be required when we will have API Search features, that take a lot of Quota.
+<br> Hopefully YouTube will give us unlimited quota for these simple features in future
+<br> May always be required when we will have API Search features, that take a lot of Quota.
