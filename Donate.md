@@ -1,9 +1,9 @@
 We are volunteers. ImprovedTube is made out of love for our users. Your happiness is the currency of our hearts.  We dare to keep ImprovedTube open-source and free, despite it is still a lot of work, that won't stop while YouTube releases updates.
 
-<table align="right"><tr><td><a href="https://github.com/code4charity/YouTube-Extension/wiki/Donate"><img src="https://ethereum.org/static/da3e74023b0d48abaf82cda76e36939a/31987/ethereum-logo-landscape-purple.png" alt="Ethereum" height="18px"></td>
+<table align="right"><tr><td><a href="https://github.com/code4charity/YouTube-Extension/wiki/Donate">ETH <br> & Ethereum-Tokens<imgX src="https://ethereum.org/favicon.ico" alt="ETH & Ethereum Tokens" height="18px"></td>
 		<td><samp>0xf6E03Ffa6B04c972C45c91D6Bc449Be81E1C527c</samp></td>
 	</tr><tr>
-		<td><a href="https://github.com/code4charity/YouTube-Extension/wiki/Donate"> <a href="https://github.com/code4charity/YouTube-Extension/wiki/Donate"><img src="https://bitcoincash.org/graphics/img/6-bitcoin-cash-logo-horizontal-small.png" alt="BitcoinCash" height="12px"></td>
+		<td><a href="https://github.com/code4charity/YouTube-Extension/wiki/Donate"> BitcoinCash <a href="https://github.com/code4charity/YouTube-Extension/wiki/Donate"><img src="https://bitcoincash.org/favicon.ico" alt="BitcoinCash" height="12px"></td>
 		<td><samp>qqseudey582dz72l23nspw0ch8ezlgty25jpqjdkun</samp></td>
 	</tr>
 	<tr>
