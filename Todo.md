@@ -1,0 +1,3 @@
+- [ ] GitHub wiki
+- [ ] [Translations](https://github.com/code-for-charity/YouTube-Extension/wiki/Translations)
+- [ ] ...
