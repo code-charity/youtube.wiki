@@ -5,7 +5,7 @@
 4. Click the `Load unpacked` button & Select the extracted folder
 
 #### Firefox / LibreWolf / Waterfox / IceCat
-1. Download & extract the [lates version](https://github.com/code4charity/YouTube-Extension/archive/refs/heads/master.zip) or  [release](https://github.com/ImprovedTube/ImprovedTube/releases/latest)
+1. Download & extract the [latest version](https://github.com/code4charity/YouTube-Extension/archive/refs/heads/master.zip) or  [release](https://github.com/ImprovedTube/ImprovedTube/releases/latest)
 2. Go to `Add-ons` (*about:addons*)
 3. Click on `Extensions` tab
 4. Click on `Debug Add-ons` (*about:debugging#/runtime/this-firefox*)
