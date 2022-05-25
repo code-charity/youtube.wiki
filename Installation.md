@@ -1,5 +1,5 @@
 #### Chromium / Brave / Edge / Vivaldi
-1. Download & extract the [lates version](https://github.com/code4charity/YouTube-Extension/archive/refs/heads/master.zip) or  [release](https://github.com/ImprovedTube/ImprovedTube/releases/latest)
+1. Download & extract the [latest version](https://github.com/code4charity/YouTube-Extension/archive/refs/heads/master.zip) or  [release](https://github.com/ImprovedTube/ImprovedTube/releases/latest)
 2. Go to your Browser's Extensions page (*chrome://extensions/*)
 3. Activate `Developer mode`
 4. Click the `Load unpacked` button & Select the extracted folder
@@ -13,5 +13,5 @@
 6. Select the `manifest.json` file from unzipped folder
 
 #### Safari
-1. Download & extract the [lates version](https://github.com/code4charity/YouTube-Extension/archive/refs/heads/master.zip) or  [release](https://github.com/ImprovedTube/ImprovedTube/releases/latest)
+1. Download & extract the [latest version](https://github.com/code4charity/YouTube-Extension/archive/refs/heads/master.zip) or  [release](https://github.com/ImprovedTube/ImprovedTube/releases/latest)
 2. [Issue](https://github.com/code4charity/YouTube-Extension/issues/494#issuecomment-675098753)
