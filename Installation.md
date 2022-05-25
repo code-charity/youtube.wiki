@@ -1,3 +1,16 @@
+## Install via extension store
+#### Chrome / Chromium / Brave / Vivaldi
+https://chrome.google.com/webstore/detail/improve-youtube-open-sour/bnomihfieiccainjcjblhegjgglakjdd
+#### Edge
+https://microsoftedge.microsoft.com/addons/detail/knbckijjjbmkjiagojjneoplbjilfllc
+#### Firefox / LibreWolf / Waterfox / IceCat
+https://addons.mozilla.org/en-US/firefox/addon/youtube-addon/
+#### Opera
+https://addons.opera.com/de/extensions/details/improvedtube-youtube-extension/
+#### Whale
+https://developer.whale.naver.com/detail/npfgdbojchpofhjdleehaoddbmbonbpa
+
+## Install via source code
 #### Chrome / Chromium / Brave / Edge / Vivaldi
 1. Download & extract the [latest version](https://github.com/code4charity/YouTube-Extension/archive/refs/heads/master.zip) or  [release](https://github.com/ImprovedTube/ImprovedTube/releases/latest)
 2. Go to your Browser's Extensions page (*chrome://extensions/*)
