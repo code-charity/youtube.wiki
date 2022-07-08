@@ -24,4 +24,4 @@ We believe in charity and having a positive impact in life.
 
 ----
 
-*We are up to try any 2nd Layer, even if we have no transaction in the one you use. Don't hesitate sending email too.
+_*We are up to try any 2nd Layer, even if we have no transaction in the one you use. Don't hesitate sending email too._
