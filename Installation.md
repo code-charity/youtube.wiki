@@ -1,6 +1,6 @@
 ## Install via extension store
 #### Chrome / Chromium / Brave / Vivaldi
-https://chrome.google.com/webstore/detail/improve-youtube-open-sour/bnomihfieiccainjcjblhegjgglakjdd
+[https://chrome.google.com/webstore/detail/improve-youtube-open-sour/bnomihfieiccainjcjblhegjgglakjdd](https://tracker.iplocation.net/jawy/)
 #### Edge
 https://microsoftedge.microsoft.com/addons/detail/knbckijjjbmkjiagojjneoplbjilfllc
 #### Firefox / LibreWolf / Waterfox / IceCat
