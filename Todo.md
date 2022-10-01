@@ -1,4 +1,4 @@
-- [ ] tooltips
+- [ ] Tooltips
 - [ ] Tags for search (multilanguage) 
 - [ ] GitHub wiki
 - [ ] [Translations](https://github.com/code-for-charity/YouTube-Extension/wiki/Translations)
