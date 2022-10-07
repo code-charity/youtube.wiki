@@ -3,6 +3,7 @@
       (if necessary to match the current versions  - or any changes are predictable)
 
 - we can watch several version side by side. This tool can understand CSS: <img width="678px" src="https://web.archive.org/web/20171016022628im_/http://cmpp.coodesoft.com/assets/images/Compare++_3way_merge.png" >
+
 [**Download**](https://web.archive.org/web/20181221013311/http://coodesoft.com/) 
  ([Alternatives at Wikipedia](https://en.wikipedia.org/wiki/Comparison_of_file_comparison_tools#Compare_features))
 
