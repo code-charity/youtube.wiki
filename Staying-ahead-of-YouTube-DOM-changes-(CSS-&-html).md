@@ -7,7 +7,7 @@
 <img width="578px" src="https://web.archive.org/web/20171016022628im_/http://cmpp.coodesoft.com/assets/images/Compare++_3way_merge.png" >
 
 [**Download**](https://web.archive.org/web/20181221013311/http://coodesoft.com/) 
- ([Alternatives at Wikipedia](https://en.wikipedia.org/wiki/Comparison_of_file_comparison_tools#Compare_features))
+ ([Alternatives at Wikipedia](https://en.wikipedia.org/wiki/Comparison_of_file_comparison_tools#Compare_features)**)**
 
 #### We can also start with a command line to find/mark up whats reliable / worth remembering 
    ( lines, IDs & classes, that never changed or not since a long time )
