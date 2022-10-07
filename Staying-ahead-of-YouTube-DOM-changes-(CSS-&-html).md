@@ -8,7 +8,7 @@
 [**Download**](https://web.archive.org/web/20181221013311/http://coodesoft.com/) 
  ([Alternatives at Wikipedia](https://en.wikipedia.org/wiki/Comparison_of_file_comparison_tools#Compare_features))
 
-  - We can also start with a command line to just find/mark up what lines, IDs, classes never changed or not since a long time 
+  - We can also start with a command line to just find/mark up what lines, IDs, classes never changed or since a long time 
     = reliable / worth remembering 
-    - getting more versions  [2021](https://web.archive.org/web/20211110155759if_/https://www.youtube.com/watch?v=jNQXAC9IVRw) 
-     [2020](https://web.archive.org/web/20201110155759if_/https://www.youtube.com/watch?v=jNQXAC9IVRw)          ( web.archive.org/web/**2021**1110155759if_/https://..... )
+    - getting more Versions:  [2021](https://web.archive.org/web/20211110155759if_/https://www.youtube.com/watch?v=jNQXAC9IVRw) 
+     [2020](https://web.archive.org/web/20201110155759if_/https://www.youtube.com/watch?v=jNQXAC9IVRw)  [2019](https://web.archive.org/web/20191110155759if_/https://www.youtube.com/watch?v=jNQXAC9IVRw)   ( web.archive.org/web/**2021**1110155759if_/https://..... )
