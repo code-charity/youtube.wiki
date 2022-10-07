@@ -1,4 +1,4 @@
-#### Many/most important CSS IDs  & pathes should be the same in all current & future youtube.  
+#### Many/most important CSS IDs  & pathes _should_ be the same in all current & future youtube.  
  - else, if any necessary, we can support multiple version & predict changes
     - next to JS, CSS also allows wildcards & some regular expressions  ^=  $=  ~=  *=   
 ---
