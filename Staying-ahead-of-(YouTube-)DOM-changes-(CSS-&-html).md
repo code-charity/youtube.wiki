@@ -3,7 +3,7 @@
     - next to JS, CSS also allows wildcards & some regular expressions  ^=  $=  ~=  *=   
 ---
 
-#### We can watch several version side by side. (This tool understands CSS: 
+#### We can watch 3+ versions side by side. (This tool understands CSS: 
 <img width="578px" src="https://web.archive.org/web/20171016022628im_/http://cmpp.coodesoft.com/assets/images/Compare++_3way_merge.png" >
 
 [**Download**](https://web.archive.org/web/20181221013311/http://coodesoft.com/) 
