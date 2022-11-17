@@ -4,7 +4,7 @@
 
 2. Reloading quickly: https://chrome.google.com/webstore/detail/extensions-reloader/fimgfedafeadlieiabdeeaodndnlbhid (1 Click instead of a few - enable the option to reload the current tab too)  _( - Alternatively: Fully automatic: https://github.com/rubenspgcavalcante/webpack-extension-reloader )_
 
- 3. (More: [Staying ahead of 3 Versions](https://github.com/code-for-charity/ImprovedTube-for-YouTube/wiki/Analysing-several-Versions-(--If-ever.-be-it-YouTube-DOM-changes.-Or-repo-code)), ... , ... )
+ 3. (More: [Staying ahead of 3 Versions](https://github.com/code-for-charity/ImprovedTube-for-YouTube/wiki/Staying-ahead-of-several-Versions-(If-ever.-be-it-YouTube-DOM-changes.-Or-repo-code)), ... , ... )
 #### Adding features:
 #### Bug fixing:  
 <del> 1. Find a broken feature
