@@ -1,8 +1,12 @@
+- Github issues 
+- Documentation
 - [ ] Tooltips
 - [ ] Tags for search (multilanguage) 
 - [ ] GitHub wiki
 - [ ] [Translations](https://github.com/code-for-charity/YouTube-Extension/wiki/Translations)
 - [ ] ...
+
+----
 
 Reading issues in ranked/structured/motivating ways:
 
@@ -15,4 +19,4 @@ Reading issues in ranked/structured/motivating ways:
 <i> - "tidy" could be first in the ToDo-List, besides it is last in the ToDo list requiring permission and assumming new contributors reading it, while repeat-contributors tidy already.  </i>
 <hr>
 
-you might also want to edit our Readme, to get the gist easier (or discuss /suggest)
+(you might also want to edit our Readme, to get the gist easier or discuss /suggest)
