@@ -1,5 +1,5 @@
-- Github issues 
-- Documentation
+- [ ] Github issues 
+- [ ] Documentation
 - [ ] Tooltips
 - [ ] Tags for search (multilanguage) 
 - [ ] GitHub wiki
