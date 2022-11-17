@@ -1,6 +1,6 @@
 <div align="center">
 
-# See pages on the right 
+# Contents are on the right 
 
 <div align="right">
 Some documentation for the Repo. Github Wikis can't do a lot. 
