@@ -1,15 +1,19 @@
-## With coding
-### Adding new features
-Soon.
+## Coding - Browser Extension development:
 
-### Bug fixing
-1. Find a broken feature
+1. Use a JS IDE!
+
+2. Reloading quickly: https://chrome.google.com/webstore/detail/extensions-reloader/fimgfedafeadlieiabdeeaodndnlbhid (1 Click instead of a few - enable the option to reload the current tab too)  _( - Alternatively: Fully automatic: https://github.com/rubenspgcavalcante/webpack-extension-reloader )_
+
+ 3. (More: [Staying ahead of 3 Versions](https://github.com/code-for-charity/ImprovedTube-for-YouTube/wiki/Analysing-several-Versions-(--If-ever.-be-it-YouTube-DOM-changes.-Or-repo-code)), ... , ... )
+#### Adding features:
+#### Bug fixing:  
+<del> 1. Find a broken feature
 2. Open the [youtube-scripts.js](https://github.com/code4charity/YouTube-Extension/blob/master/youtube-scripts.js)
 3. Find the first comment "_TABLE OF CONTENTS_" (the list of features below is in the same order as the ImprovedTube settings)
 4. Use the search function in your text editor and find the feature you want (eg "_2.1.1 Player size_")
-5. ...
+5. ...  </del>
 
-## Without coding
+## Without coding:
 ### Testing
 You can help us by logging any [issues](https://github.com/ImprovedTube/ImprovedTube/issues) you find. As a small team, prioritization is critical, so knowing which issues are impactful for many users can help us with that prioritization.
 
