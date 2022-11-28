@@ -1,10 +1,13 @@
-## Coding - Browser Extension development:
+## Browser Extension development (code):
 
 - Use a JS IDE!
 
 -  Reloading quickly: [Extension Reloader](https://chrome.google.com/webstore/detail/extensions-reloader/fimgfedafeadlieiabdeeaodndnlbhid) (1 Click instead of 2-5. Enable the option to reload the current tab too)  _( - Alternatively: Fully automatic: https://github.com/rubenspgcavalcante/webpack-extension-reloader )_
 
 _(More: [Staying ahead of 3 Versions of anything](https://github.com/code-for-charity/ImprovedTube-for-YouTube/wiki/Staying-ahead-of-several-Versions-(If-ever.-be-it-YouTube-DOM-changes.-Or-repo-code)), ... , ... )_
+
+- You can also save the clicks for a Github Pull Request with the commands:  `gh pr create --base master --title "my PR" --body "fixing..."`   alternatively:    `hub pull-request` (acts as a wrapper for git)  
+
 #### Adding features:
 #### Bug fixing:  
 <del> 1. Find a broken feature
@@ -13,7 +16,9 @@ _(More: [Staying ahead of 3 Versions of anything](https://github.com/code-for-ch
 4. Use the search function in your text editor and find the feature you want (eg "_2.1.1 Player size_")
 5. ...  </del>
 
-## Without coding:
+
+
+## Without code:
 ### Testing
 You can help us by logging any [issues](https://github.com/ImprovedTube/ImprovedTube/issues) you find. As a small team, prioritization is critical, so knowing which issues are impactful for many users can help us with that prioritization.
 
