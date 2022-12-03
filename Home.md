@@ -1,4 +1,4 @@
-# Documentation for contributors (Developers, Translators, ..) & users
+# Documentation for Developers, Translators, .. & users
 
 <div align="center">
 
