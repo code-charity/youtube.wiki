@@ -1,3 +1,5 @@
+# Editing Documentation for contributors (Developers, Translators, ..) & users
+
 <div align="center">
 
 # Contents are on the right 
