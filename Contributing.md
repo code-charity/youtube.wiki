@@ -1,6 +1,6 @@
 ## Browser Extension development (code):
 
-- ( [install from source](https://github.com/code-for-charity/ImprovedTube-for-YouTube/wiki/Z)-Installation#install-via-source-code) )
+- ( [install from source](https://github.com/code-for-charity/ImprovedTube-for-YouTube/wiki/Z\)-Installation#install-via-source-code) )
 
 - Use a JS IDE!
 
