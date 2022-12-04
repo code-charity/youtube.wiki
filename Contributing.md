@@ -3,8 +3,8 @@
 - ( [install from source](https://github.com/code-for-charity/ImprovedTube-for-YouTube/wiki/Z\)-Installation#install-via-source-code) )
 
 - Check the [most frequent bugs](https://github.com/code-for-charity/ImprovedTube-for-YouTube/issues?q=label%3Abug+sort%3Acomments-desc+is%3Aopen+-label%3A_+)    (also linked in [readme.md#to-do](https://github.com/code-for-charity/ImprovedTube-for-YouTube#-to-dolist) + precisely: [wiki/todo](https://github.com/code-for-charity/ImprovedTube-for-YouTube/wiki/Todo)  )
-  - advanced: label:important (critical architecture), pinned issues (meaningful).   
-    - feature Requests: The best ones (sometimes hard work) are labeled  [#Set-and-forget](https://github.com/code-for-charity/ImprovedTube-for-YouTube/labels/Set%20%26%20forget%20%28automatic%20feature%29), [#Plan](https://github.com/code-for-charity/ImprovedTube-for-YouTube/labels/%F0%9F%A7%A9Plan%20ready), [#Unique](https://github.com/code-for-charity/ImprovedTube-for-YouTube/labels/%E2%9C%B0Unique), ... 
+  - **advanced: **label:important (critical architecture), pinned issues (meaningful).   
+    - **feature Requests:** The best ones (sometimes hard work) are labeled  [#Set-and-forget](https://github.com/code-for-charity/ImprovedTube-for-YouTube/labels/Set%20%26%20forget%20%28automatic%20feature%29), [#Plan](https://github.com/code-for-charity/ImprovedTube-for-YouTube/labels/%F0%9F%A7%A9Plan%20ready), [#Unique](https://github.com/code-for-charity/ImprovedTube-for-YouTube/labels/%E2%9C%B0Unique), ... 
 
 ### **Dev. convenience / structure**
  - Probably use a JS IDE
