@@ -26,15 +26,6 @@ _(More: [Staying ahead of 3 Versions of anything](https://github.com/code-for-ch
 
 - You can also save the clicks for a Github Pull Request with the commands:  `gh pr create --base master --title "my PR" --body "fixing..."`   alternatively:    `hub pull-request` (acts as a wrapper for git)  
 
-**Adding features:**
-
-<del><b> Bug fixing: </b> 1. Find a broken feature
-2. Open the [youtube-scripts.js](https://github.com/code4charity/YouTube-Extension/blob/master/youtube-scripts.js)
-3. Find the first comment "_TABLE OF CONTENTS_" (the list of features below is in the same order as the ImprovedTube settings)
-4. Use the search function in your text editor and find the feature you want (eg "_2.1.1 Player size_")
-5. ...  </del>
-
-
 
 ## Contributing without code:
 ### Testing
