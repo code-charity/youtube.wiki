@@ -16,10 +16,9 @@
 
  -  Reloading quickly: [Extension Reloader](https://chrome.google.com/webstore/detail/extensions-reloader/fimgfedafeadlieiabdeeaodndnlbhid) (1 Click instead of 2-5. Enable the option to reload the current tab too)  _( - Alternatively: Fully automatic: https://github.com/rubenspgcavalcante/webpack-extension-reloader )_
 
-_(More: [Staying ahead of 3 Versions of anything](https://github.com/code-for-charity/ImprovedTube-for-YouTube/wiki/Staying-ahead-of-several-Versions-(If-ever.-be-it-YouTube-DOM-changes.-Or-repo-code)), ... , ... )_
-
 - You can also save the clicks for a Github Pull Request with the commands:  `gh pr create --base master --title "my PR" --body "fixing..."`   alternatively:    `hub pull-request` (acts as a wrapper for git)  
 
+- _[Staying ahead of 3 Versions of anything](https://github.com/code-for-charity/ImprovedTube-for-YouTube/wiki/Staying-ahead-of-several-Versions-(If-ever.-be-it-YouTube-DOM-changes.-Or-repo-code)), ... , ... )_
 
 ## Contributing without code:
 ### Testing
