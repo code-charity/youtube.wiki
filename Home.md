@@ -6,7 +6,7 @@
 
 Github Wikis can't do a lot. 
 
-(Documentation for Users should come integrated in the extension)
+(Documentation for Users should come linked/integrated in the extension)
 </div></div>
 
 ## Browser Extension development (code):
