@@ -1,17 +1,14 @@
-<div align="center">
-<b> Some Documentation for Developers, Translators, .. & users
-
-<div align="right">
-<br> [ More pages are on the right ] </b>
+<div align="center"> <b> Some Documentation for Developers, Translators, .. & users </b>
+<div align="right"> <b> [ More pages are on the right ] </b>
 <br><i> (Documentation for Users should come, linked/integrated in the extension)</i>
 
-<div align="center">
-**Browser Extension development (code):
+<br>
+**Browser Extension development (code)**
 
-**Dev convenience / structure:**
+**Dev convenience / structure**
 
 
-**Contributing without code:**
+**Contributing without code**
 
 </div>
 
