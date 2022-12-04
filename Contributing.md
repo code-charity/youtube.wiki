@@ -2,7 +2,7 @@
 
 - ( [install from source](https://github.com/code-for-charity/ImprovedTube-for-YouTube/wiki/Z\)-Installation#install-via-source-code) )
 
-- Use a JS IDE!
+- Probably use a JS IDE
 
 -  Reloading quickly: [Extension Reloader](https://chrome.google.com/webstore/detail/extensions-reloader/fimgfedafeadlieiabdeeaodndnlbhid) (1 Click instead of 2-5. Enable the option to reload the current tab too)  _( - Alternatively: Fully automatic: https://github.com/rubenspgcavalcante/webpack-extension-reloader )_
 
