@@ -2,17 +2,22 @@
 
 - ( [install from source](https://github.com/code-for-charity/ImprovedTube-for-YouTube/wiki/Z\)-Installation#install-via-source-code) )
 
-- Probably use a JS IDE
+- Check the [most frequent bugs](https://github.com/code-for-charity/ImprovedTube-for-YouTube/issues?q=label%3Abug+sort%3Acomments-desc+is%3Aopen+-label%3A_+)    (also linked in [readme.md#to-do](https://github.com/code-for-charity/ImprovedTube-for-YouTube#-to-dolist)  )
+  - advanced: label:important (critical architecture), pinned issues (meaningful).   
+    - feature Requests: best ones (maybe hard work) are labeled  #Plan, #Set-and-forget,  #Unique, ... 
 
--  Reloading quickly: [Extension Reloader](https://chrome.google.com/webstore/detail/extensions-reloader/fimgfedafeadlieiabdeeaodndnlbhid) (1 Click instead of 2-5. Enable the option to reload the current tab too)  _( - Alternatively: Fully automatic: https://github.com/rubenspgcavalcante/webpack-extension-reloader )_
+**Dev convenience / structure:**
+ - Probably use a JS IDE
+
+ -  Reloading quickly: [Extension Reloader](https://chrome.google.com/webstore/detail/extensions-reloader/fimgfedafeadlieiabdeeaodndnlbhid) (1 Click instead of 2-5. Enable the option to reload the current tab too)  _( - Alternatively: Fully automatic: https://github.com/rubenspgcavalcante/webpack-extension-reloader )_
 
 _(More: [Staying ahead of 3 Versions of anything](https://github.com/code-for-charity/ImprovedTube-for-YouTube/wiki/Staying-ahead-of-several-Versions-(If-ever.-be-it-YouTube-DOM-changes.-Or-repo-code)), ... , ... )_
 
 - You can also save the clicks for a Github Pull Request with the commands:  `gh pr create --base master --title "my PR" --body "fixing..."`   alternatively:    `hub pull-request` (acts as a wrapper for git)  
 
-#### Adding features:
-#### Bug fixing:  
-<del> 1. Find a broken feature
+**Adding features:**
+
+<del><b> Bug fixing: </b> 1. Find a broken feature
 2. Open the [youtube-scripts.js](https://github.com/code4charity/YouTube-Extension/blob/master/youtube-scripts.js)
 3. Find the first comment "_TABLE OF CONTENTS_" (the list of features below is in the same order as the ImprovedTube settings)
 4. Use the search function in your text editor and find the feature you want (eg "_2.1.1 Player size_")
