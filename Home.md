@@ -1,40 +1,14 @@
 <div align="center">
 <b> Some Documentation for Developers, Translators, .. & users
 <br> [ More pages are on the right ] </b>
-<br><i> (Documentation for Users should come, linked/integrated in the extension)</i></div>
+<br><i> (Documentation for Users should come, linked/integrated in the extension)</i>
 
-## Browser Extension development (code):
-
-- ( [install from source](https://github.com/code-for-charity/ImprovedTube-for-YouTube/wiki/Z\)-Installation#install-via-source-code) )
-
-- Check the [most frequent bugs](https://github.com/code-for-charity/ImprovedTube-for-YouTube/issues?q=label%3Abug+sort%3Acomments-desc+is%3Aopen+-label%3A_+)    (also linked in [readme.md#to-do](https://github.com/code-for-charity/ImprovedTube-for-YouTube#-to-dolist)  )
-  - advanced: label:important (critical architecture), pinned issues (meaningful).   
-    - feature Requests: best ones (maybe hard work) are labeled  #Plan, #Set-and-forget,  #Unique, ... 
+**Browser Extension development (code):
 
 **Dev convenience / structure:**
- - Probably use a JS IDE
 
- -  Reloading quickly: [Extension Reloader](https://chrome.google.com/webstore/detail/extensions-reloader/fimgfedafeadlieiabdeeaodndnlbhid) (1 Click instead of 2-5. Enable the option to reload the current tab too)  _( - Alternatively: Fully automatic: https://github.com/rubenspgcavalcante/webpack-extension-reloader )_
 
-- You can also save the clicks for a Github Pull Request with the commands:  `gh pr create --base master --title "my PR" --body "fixing..."`   alternatively:    `hub pull-request` (acts as a wrapper for git)  
+**Contributing without code:**
 
-- _[Staying ahead of 3 Versions of anything](https://github.com/code-for-charity/ImprovedTube-for-YouTube/wiki/Staying-ahead-of-several-Versions-(If-ever.-be-it-YouTube-DOM-changes.-Or-repo-code)), ... , ... )_
+</div>
 
-## Contributing without code:
-### Testing
-You can help us by logging any [issues](https://github.com/ImprovedTube/ImprovedTube/issues) you find. As a small team, prioritization is critical, so knowing which issues are impactful for many users can help us with that prioritization.
-
-### Translation
-You can help us translate ImprovedTube into your language. Please, check [the wiki page](https://github.com/ImprovedTube/ImprovedTube/wiki/Translations).
-
-### Promote
-You can write a blog post or make YouTube video. If you did it, then send a link to our email, and we will publish it on the GitHub page. Also help get the word out by telling your friends, or discussing it on a forum you frequent.
-
-### Donate
-We are volunteers. ImprovedTube is made out of love for our users. Your happiness is the currency of our hearts. We dare to keep ImprovedTube open-source and free, despite it is still a lot of work, that won't stop while YouTube releases updates.
-
-[How to use Bitcoin?](https://bitcoin.org/en/getting-started#start-section-1)
-* [Bitcoin](https://bitcoin.org/): 144kqL6nGEQtVL3QCdADY4EtduZ95Vu1pL
-* [Ethereum](https://ethereum.org/): 0xf6E03Ffa6B04c972C45c91D6Bc449Be81E1C527c
-* [Stellar](https://www.stellar.org/): GC25BRDKV5HIJX4IZJXFNKG5PWEPZX56NZKTDJ5YCR4O6YY7Y3M2JL65
-* [BitcoinCash](https://www.bitcoincash.org/): qqseudey582dz72l23nspw0ch8ezlgty25jpqjdkun
