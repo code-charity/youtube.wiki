@@ -1,13 +1,7 @@
-<div align="right">
-
-## Some Documentation for Developers, Translators, .. & users
-
-## More pages are on the right 
-
-Github Wikis can't do a lot. 
-
-(Documentation for Users should come linked/integrated in the extension)
-</div></div>
+<div align="center">
+<b> Some Documentation for Developers, Translators, .. & users
+<br> [ More pages are on the right ] </b>
+<br><i> (Documentation for Users should come, linked/integrated in the extension)</i></div>
 
 ## Browser Extension development (code):
 
