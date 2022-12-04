@@ -6,7 +6,7 @@
   - advanced: label:important (critical architecture), pinned issues (meaningful).   
     - feature Requests: best ones (maybe hard work) are labeled  #Plan, #Set-and-forget,  #Unique, ... 
 
-**Dev convenience / structure:**
+### **Dev convenience / structure:**
  - Probably use a JS IDE
 
  -  Reloading quickly: [Extension Reloader](https://chrome.google.com/webstore/detail/extensions-reloader/fimgfedafeadlieiabdeeaodndnlbhid) (1 Click instead of 2-5. Enable the option to reload the current tab too)  _( - Alternatively: Fully automatic: https://github.com/rubenspgcavalcante/webpack-extension-reloader )_
