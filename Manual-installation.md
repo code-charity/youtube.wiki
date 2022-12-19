@@ -12,4 +12,4 @@
 5. Click on the `Load unpacked` button and select `manifest.json` file from the extracted folder
 
 ## Safari
-- https://github.com/code4charity/YouTube-Extension/issues/494#issuecomment-675098753
+https://github.com/code4charity/YouTube-Extension/issues/494#issuecomment-675098753
