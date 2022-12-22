@@ -35,7 +35,7 @@ We are volunteers. ImprovedTube is made out of love for our users. Your happines
    - You can save clicks for Github Pull Requests too with the command:  `gh pr create --base master --title "my PR" --body "fixing..."`   ( alternatively:    `hub pull-request` acts as a wrapper for `git`)
 
  - more: 
-   - [ ] Staying ahead of DOM changes: Comparing 3 Versions.  -  The important CSS IDs (& pathes) _should_ be the same in all current & future YouTube.
+   - [ ] Staying ahead of changes: Comparing 3 Versions.  -  The important CSS IDs (& pathes) _should_ be the same in all current & future YouTube.
 Yet, where necessary, we could predict some changes or support parallel version  ( Our code could automatically search the DOM for new names when old ones disappeared. And CSS allows wildcards & some "regular expressions" *= ^= $= .)  
 Youtube versions:  [archive.org/2021/youtube](https://web.archive.org/web/20211110155759if_/https://www.youtube.com/watch?v=jNQXAC9IVRw), [2020](https://web.archive.org/web/20201110155759if_/https://www.youtube.com/watch?v=jNQXAC9IVRw), [2019](https://web.archive.org/web/20191110155759if_/https://www.youtube.com/watch?v=jNQXAC9IVRw)
 
