@@ -34,6 +34,7 @@ We are volunteers. ImprovedTube is made out of love for our users. Your happines
  - Save some clicks while Testing Browser Extensions (reloading quickly): [Extension Reloader](https://chrome.google.com/webstore/detail/extensions-reloader/fimgfedafeadlieiabdeeaodndnlbhid) (Enable the option to reload the current tab too) _( - Alternatively: Fully automatic: https://github.com/rubenspgcavalcante/webpack-extension-reloader )_
    - You can save clicks for Github Pull Requests too with the command:  `gh pr create --base master --title "my PR" --body "fixing..."`   ( alternatively:    `hub pull-request` acts as a wrapper for `git`)
 
+
  - more: 
    - [ ] Staying ahead of changes: Comparing 3 Versions.  -  The important CSS IDs (& pathes) _should_ be the same in all current & future YouTube.
 Yet, where necessary, we could predict some changes or support parallel version  ( Our code could automatically search the DOM for new names when old ones disappeared. And CSS allows wildcards & some "regular expressions" *= ^= $= .)  
