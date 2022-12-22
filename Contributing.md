@@ -29,13 +29,13 @@ We are volunteers. ImprovedTube is made out of love for our users. Your happines
 3. Find the first comment "_TABLE OF CONTENTS_" (the list of features below is in the same order as the ImprovedTube settings)
 4. Use the search function in your text editor and find the feature you want (eg "_2.1.1 Player size_")
 5. ...  </del>
-#### Development Resources / convenience 
+#### Development Resources / Convenience 
  - Probably use a JS IDE
  - Save some clicks while Testing Browser Extensions (reloading quickly): [Extension Reloader](https://chrome.google.com/webstore/detail/extensions-reloader/fimgfedafeadlieiabdeeaodndnlbhid) (Enable the option to reload the current tab too) _( - Alternatively: Fully automatic: https://github.com/rubenspgcavalcante/webpack-extension-reloader )_
    - You can save clicks for Github Pull Requests too with the command:  `gh pr create --base master --title "my PR" --body "fixing..."`   ( alternatively:    `hub pull-request` acts as a wrapper for `git`)
----
-more: 
-- [ ] Staying ahead of DOM changes: Comparing 3 Versions.  -  The important CSS IDs (& pathes) _should_ be the same in all current & future YouTube.
+
+ - more: 
+   - [ ] Staying ahead of DOM changes: Comparing 3 Versions.  -  The important CSS IDs (& pathes) _should_ be the same in all current & future YouTube.
 Yet, where necessary, we could predict some changes or support parallel version  ( Our code could automatically search the DOM for new names when old ones disappeared. And CSS allows wildcards & some "regular expressions" *= ^= $= .)  
 Youtube versions:  [archive.org/2021/youtube](https://web.archive.org/web/20211110155759if_/https://www.youtube.com/watch?v=jNQXAC9IVRw), [2020](https://web.archive.org/web/20201110155759if_/https://www.youtube.com/watch?v=jNQXAC9IVRw), [2019](https://web.archive.org/web/20191110155759if_/https://www.youtube.com/watch?v=jNQXAC9IVRw)
 
