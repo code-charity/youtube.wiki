@@ -17,3 +17,32 @@ We are volunteers. ImprovedTube is made out of love for our users. Your happines
 * [Ethereum](https://ethereum.org/): 0xf6E03Ffa6B04c972C45c91D6Bc449Be81E1C527c
 * [Stellar](https://www.stellar.org/): GC25BRDKV5HIJX4IZJXFNKG5PWEPZX56NZKTDJ5YCR4O6YY7Y3M2JL65
 * [BitcoinCash](https://www.bitcoincash.org/): qqseudey582dz72l23nspw0ch8ezlgty25jpqjdkun
+
+---
+---
+
+### Development
+- [ ] [Frequent bugs](https://github.com/code-for-charity/ImprovedTube-for-YouTube/issues?q=label%3Abug+sort%3Acomments-desc+is%3Aopen+-label%3A_+)    <del> (also linked in [readme.md#to-do](https://github.com/code-for-charity/ImprovedTube-for-YouTube#-to-dolist) + precisely: [wiki/todo](https://github.com/code-for-charity/ImprovedTube-for-YouTube/wiki/Todo)  )</del> 
+  - [ ] Advanced: [label:important]([https://github.com/code-for-charity/ImprovedTube-for-YouTube/labels/important](https://github.com/code-for-charity/ImprovedTube-for-YouTube/issues?q=is%3Aopen+label%3Aimportant+sort%3Aupdated-desc)) & Pinned issues (meaningful).   
+  - [ ] Feature Requests. 'Deep' ones are labeled  [#Set-and-forget]([https://github.com/code-for-charity/ImprovedTube-for-YouTube/labels/Set%20%26%20forget%20%28automatic%20feature%29](https://github.com/code-for-charity/ImprovedTube-for-YouTube/issues?q=is%3Aopen+label%3A%22Set+%26+forget+%28automatic+feature%29%22+sort%3Aupdated-desc)), [#Plan]([https://github.com/code-for-charity/ImprovedTube-for-YouTube/labels/%F0%9F%A7%A9Plan%20ready](https://github.com/code-for-charity/ImprovedTube-for-YouTube/issues?q=is%3Aopen+label%3A%22%F0%9F%A7%A9Plan+ready%22+sort%3Aupdated-desc)), [#Unique]([https://github.com/code-for-charity/ImprovedTube-for-YouTube/labels/%E2%9C%B0Unique](https://github.com/code-for-charity/ImprovedTube-for-YouTube/issues?q=is%3Aopen+label%3A%E2%9C%B0Unique+sort%3Aupdated-desc)), ... 
+
+<del>**Adding features:** <br>
+<b> Bug fixing: </b> 1. Find a broken feature
+2. Open the [youtube-scripts.js](https://github.com/code4charity/YouTube-Extension/blob/master/youtube-scripts.js)
+3. Find the first comment "_TABLE OF CONTENTS_" (the list of features below is in the same order as the ImprovedTube settings)
+4. Use the search function in your text editor and find the feature you want (eg "_2.1.1 Player size_")
+5. ...  </del>
+
+#### Development Convenience 
+ - (1. use a JS IDE)
+ - Testing Browser Extension changes with 1 click: [Extension Reloader](https://chrome.google.com/webstore/detail/extensions-reloader/fimgfedafeadlieiabdeeaodndnlbhid) & enable the option to reload the current tab too<br>
+  - Alternatively fully automatic: https://github.com/rubenspgcavalcante/webpack-extension-reloader 
+- Github Pull Requests by command-line: `gh pr create --base master --title "my PR" --body "fixing..."`   
+  - Alternatively:    `hub pull-request` acts as a wrapper for `git`) https://github.com/github/hub
+ - [ ] [#842](https://github.com/code-for-charity/ImprovedTube-for-YouTube/issues/842)
+   - [ ] https://github.com/code-for-charity/ImprovedTube-for-YouTube/blob/master/py/building%20for%20browser%20stores.md
+
+#### Debate: Predicting Youtube DOM changes?
+The important CSS IDs (& pathes) _should_ be the same in all current & future YouTube.
+Yet, where necessary, we _could_ predict how Youtube might be renaming them...  _(An Extension _could_ even search for new names if old ones disappear. Yet Regex can be cheap. Even CSS allows some wildcards / 'regular expressions' *= ^= $= .)  
+ - An editor to compare 3 Versions: [Download](https://web.archive.org/web/20181221013311/http://coodesoft.com/)  ([Alternatives@Wikipedia](https://en.wikipedia.org/wiki/Comparison_of_file_comparison_tools#Compare_features)) (Some YouTube versions:  [archive.org/2021/youtube](https://web.archive.org/web/20211110155759if_/https://www.youtube.com/watch?v=jNQXAC9IVRw), [2020](https://web.archive.org/web/20201110155759if_/https://www.youtube.com/watch?v=jNQXAC9IVRw), [2019](https://web.archive.org/web/20191110155759if_/https://www.youtube.com/watch?v=jNQXAC9IVRw)) <br> <img width="550" src="https://camo.githubusercontent.com/c080b592e64dd16196cee0a1e22f0327678cf5292aa18fa7e5b9c43d2ec76bb0/68747470733a2f2f7765622e617263686976652e6f72672f7765622f3230313731303136303232363238696d5f2f687474703a2f2f636d70702e636f6f6465736f66742e636f6d2f6173736574732f696d616765732f436f6d706172652b2b5f337761795f6d657267652e706e67"> <br> 
