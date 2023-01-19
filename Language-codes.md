@@ -1,3 +1,5 @@
+_(merge/compare ? http://www.lingoes.net/en/translator/langcode.htm)_
+
 |Code|Name|
 |-----|-------------------|
 |af_NA|Afrikaans (Namibia)|
