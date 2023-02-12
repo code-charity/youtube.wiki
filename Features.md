@@ -1,5 +1,5 @@
-incomplete list.
-missing short description (to integrate in tooltips), longer description and preview screenshots, .gif's, videos
+incomplete list. <br>
+missing short description (to integrate in tooltips) and preview screenshots, .gif's, videos or longer descriptions
 
 
 **Player / Playback features:**
