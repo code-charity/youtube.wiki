@@ -1,4 +1,4 @@
- <div align="center"> <b> Preparing some documentation for Users & Development </b>
+ <div align="center"> <b> Preparing some documentation for Contributors, Users & Developmers </b>
 <br><br><br><div align="right">
 
  [**1.) Contributing without code**](https://github.com/code-for-charity/ImprovedTube-for-YouTube/wiki/Contributing#without-code)
