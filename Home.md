@@ -1,11 +1,11 @@
  <div align="center"> <b> Preparing some documentation for Users & Development </b>
-<br><br><div align="right">
+<br><br><br><div align="right">
 
- [**1.) For contributing without code**](https://github.com/code-for-charity/ImprovedTube-for-YouTube/wiki/Contributing#without-code)
+ [**1.) Contributing without code**](https://github.com/code-for-charity/ImprovedTube-for-YouTube/wiki/Contributing#without-code)
 
- [**2.) Extension dev. convenience**](https://github.com/code-for-charity/ImprovedTube-for-YouTube/wiki/Contributing#Development)
+ [**2.) Extension Dev.-convenience**](https://github.com/code-for-charity/ImprovedTube-for-YouTube/wiki/Contributing#Development)
 
- <b> [ More pages are on the right ] </b>
+ <br><br><br><b> [ More pages are on the right ] </b>
 <br><i>(Documentation for Users will then be linked & integrated in the extension then.)</i>
 <br>
 
