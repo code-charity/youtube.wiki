@@ -5,8 +5,7 @@
 
  [**2.) Extension Dev.-convenience**](https://github.com/code-for-charity/ImprovedTube-for-YouTube/wiki/Contributing#Development)
 
- <br><br><br><b> [ More pages are on the right ] </b>
-<br><i>(Documentation for Users will then be linked & integrated in the extension then.)</i>
+ <br><br><br><b><br><i>Making documentation for Users will be very worth it. <br> (Will be integrated and/or linked in the extension.)</i>
 <br>
 
 
