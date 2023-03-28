@@ -33,7 +33,7 @@ We are volunteers. ImprovedTube is made out of love for our users. Your happines
 4. Use the search function in your text editor and find the feature you want (eg "_2.1.1 Player size_")
 5. ...  </del>
 
-#### Dev. Convenience 
+## Dev. Convenience 
  - Testing Browser Extension changes with 1 click: [Extension Reloader](https://chrome.google.com/webstore/detail/extensions-reloader/fimgfedafeadlieiabdeeaodndnlbhid) & enable the option to reload the current tab too<br>
    - Alternatively fully automatic: https://github.com/rubenspgcavalcante/webpack-extension-reloader 
 - Depending what feature you work on : https://github.com/kdzwinel/DOMListenerExtension,  https://chrome.google.com/webstore/detail/visual-css-editor/cibffnhhlfippmhdmdkcfecncoaegdkh, https://chrome.google.com/webstore/detail/editthiscookie/fngmhnnpilhplaeedifhccceomclgfbg?hl=de
