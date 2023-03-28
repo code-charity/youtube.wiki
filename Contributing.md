@@ -36,12 +36,13 @@ We are volunteers. ImprovedTube is made out of love for our users. Your happines
 #### Dev. Convenience 
  - Testing Browser Extension changes with 1 click: [Extension Reloader](https://chrome.google.com/webstore/detail/extensions-reloader/fimgfedafeadlieiabdeeaodndnlbhid) & enable the option to reload the current tab too<br>
    - Alternatively fully automatic: https://github.com/rubenspgcavalcante/webpack-extension-reloader 
+- Depending what feature you work on : https://github.com/kdzwinel/DOMListenerExtension,  https://chrome.google.com/webstore/detail/visual-css-editor/cibffnhhlfippmhdmdkcfecncoaegdkh, https://chrome.google.com/webstore/detail/editthiscookie/fngmhnnpilhplaeedifhccceomclgfbg?hl=de
 - Github Pull Requests by command-line: `gh pr create --base master --title "my PR" --body "fixing..."`   
   - Alternatively:    `hub pull-request` acts as a wrapper for `git`) https://github.com/github/hub
  - [ ] [#842](https://github.com/code-for-charity/ImprovedTube-for-YouTube/issues/842)
    - [ ] https://github.com/code-for-charity/ImprovedTube-for-YouTube/blob/master/py/building%20for%20browser%20stores.md
 
-#### Debate: Predicting Youtube-DOM changes?
+  - **Debate: Predicting Youtube-DOM changes?**
 The important CSS IDs (& pathes) _should_ stay the same in all current & future YouTube.
 Yet, we _could_ predict how Youtube might be renaming some still...  An Extension could even search for new names if old ones disappear. More over, regEx can be cheap & even CSS allows some wildcards / 'regular expressions'  *= ^= $=  
  - An editor to compare 3 Versions: [Download](https://web.archive.org/web/20181221013311/http://coodesoft.com/)  ([Alternatives@Wikipedia](https://en.wikipedia.org/wiki/Comparison_of_file_comparison_tools#Compare_features)) 
