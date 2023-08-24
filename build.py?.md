@@ -1,6 +1,6 @@
 Our build.py needs an update!
 Building isnt currently required but favoured,
-since it might saves IOPS & our menu sometimes doesn't load fully ever since consisting of many files
+since it might saves a couple of IOPS (=storage wear down) & our menu sometimes doesn't load fully ever since consisting of many files
 
 Previously this was for FAQ:
 <del> If you're hitting a bug or just want to experiment with adding a feature, you'll want to build ImprovedTube from source.
