@@ -1,9 +1,9 @@
  <div align="center"> <b> Preparing some documentation for Contributors, Users & Developers </b>
 <br><br><br><div align="right"><br><br>
 
- [**1.) Contributing without code**](https://github.com/code-for-charity/ImprovedTube-for-YouTube/wiki/Contributing#without-code)
+ # [1.) Contributing without code](https://github.com/code-for-charity/ImprovedTube-for-YouTube/wiki/Contributing#without-code)
 
- [**2.) Extension Dev.-convenience**](https://github.com/code-for-charity/ImprovedTube-for-YouTube/wiki/Contributing#Development)
+# [**2.) Extension Dev.-convenience**](https://github.com/code-for-charity/ImprovedTube-for-YouTube/wiki/Contributing#Development)
 
  <br><br><br><b><br><i>Making documentation for Users will be very worth it. <br> (Will be integrated and/or linked in the extension.)</i>
 <br>
