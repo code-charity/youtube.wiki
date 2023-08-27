@@ -35,7 +35,7 @@ We are volunteers. ImprovedTube is made out of love for our users. Your happines
    -  + [ ] store APIs / github actions/workflows + auto testing [#842](https://github.com/code-for-charity/ImprovedTube-for-YouTube/issues/842)
  
 
-- Depending what feature you work on : https://github.com/kdzwinel/DOMListenerExtension,  https://chrome.google.com/webstore/detail/visual-css-editor/cibffnhhlfippmhdmdkcfecncoaegdkh, https://chrome.google.com/webstore/detail/editthiscookie/fngmhnnpilhplaeedifhccceomclgfbg?hl=de
+- Depending what feature you work on : https://github.com/kdzwinel/DOMListenerExtension,  https://chrome.google.com/webstore/detail/visual-css-editor/cibffnhhlfippmhdmdkcfecncoaegdkh, https://chrome.google.com/webstore/detail/editthiscookie/fngmhnnpilhplaeedifhccceomclgfbg
 - **Q:** "Youtube runs up to 3 GUI versions at once, depending what account i use..."  
    - **A:** "They might only test changes - but it could become even more versions (i.e. one for power users, one for rare users)"
        - **Remedy**:  we always have the option to sensitively offer GUI on top of Youtube, instead of fiddling to integrate our's:   CSS position:fixed or sticky)
