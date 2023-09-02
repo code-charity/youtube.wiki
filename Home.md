@@ -3,7 +3,7 @@
 
  ## [1) Contributing without code](https://github.com/code-for-charity/ImprovedTube-for-YouTube/wiki/Contributing#without-code)
 
-# [**2) Extension Dev.-convenience**](https://github.com/code-for-charity/ImprovedTube-for-YouTube/wiki/Contributing#Development) <br>
+# [**2) Development & Convenience/Efficiency**](https://github.com/code-for-charity/ImprovedTube-for-YouTube/wiki/Contributing#Development) <br>
 ### 3) Documentation for users [missing] 
  <i>(Making documentation for Users will be very worth it.) <br> (can be integrated and/or linked in the extension.)</i>
 <br>
