@@ -28,7 +28,7 @@ We are volunteers. ImprovedTube is made out of love for our users. Your happines
 
 - Use our locale.py to add / change the human language in the extension
 
-- [Updating the name or value of a feature of option in our menu? ‐ Import people's old storage!](https://github.com/code-charity/youtube/wiki/Updating-the-name-or-value-of-a-feature-of-option-in-our-menu%3F-%E2%80%90-Import-people's-old-storage!) 
+   - [Updating the name or value of a feature of option in our menu? ‐ Import people's old storage!](https://github.com/code-charity/youtube/wiki/Updating-the-name-or-value-of-a-feature-of-option-in-our-menu%3F-%E2%80%90-Import-people's-old-storage!) 
 
 ## Dev. Convenience / Efficiency / Methods
  - Testing Browser Extension changes with 1 click: [Extension Reloader](https://chrome.google.com/webstore/detail/extensions-reloader/fimgfedafeadlieiabdeeaodndnlbhid) & enable the option to reload the current tab too<br>
