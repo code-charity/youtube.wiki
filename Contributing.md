@@ -34,7 +34,7 @@ We are volunteers. ImprovedTube is made out of love for our users. Your happines
 
 - We observe the DOM for changes to apply features as soon as certain elements appear https://github.com/code-charity/youtube/blob/bdc9e0ea6d8113d3514ef22f8657473ae9622032/js%26css/web-accessible/functions.js
 
-- We react to settings changing immediately, so that we can call the feature before the next page-reload (or possibly an introductiory animation, or undoing a feature that's switched off)   https://github.com/code-charity/youtube/blob/bdc9e0ea6d8113d3514ef22f8657473ae9622032/js%26css/web-accessible/core.js#L168-L180
+- We react to settings changing immediately, so that we can call the feature before the next page-reload (or possibly an introductiory animation, or undoing a feature that's switched off)   https://github.com/code-charity/youtube/blob/bdc9e0ea6d8113d3514ef22f8657473ae9622032/js%26css/web-accessible/core.js#L168
 
 
 ## Dev. Convenience / Efficiency / Methods
