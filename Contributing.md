@@ -1,17 +1,17 @@
 ### Testing
 You can help us by logging any [issues](../issues) you find. As a small team, prioritization is critical, so knowing which issues are impactful for many users can help us with that prioritization.
 
-### Documentation
- +Videos / screenshots +Content for Tooltips +Tags for search (multilanguage)
+### Spread the word
+You can help by telling your friends, or discussing our features in a forum or on reddit, twitter, quora, etc. You can write a blog post or make YouTube video. If you do, then send a link to our email, and we will publish it too.  
+
+### We need documentation, 
+.gifs /screenshots /videos, Content for Tooltips, Tags & alternative names of the features (for search, multi-language)
 
 ### Translation
-You can help us translate ImprovedTube into your language. Please, check [the wiki page](Translations).
-
-### Promote
-You can write a blog post or make YouTube video. If you did it, then send a link to our email, and we will publish it on the GitHub page. Also help get the word out by telling your friends, or discussing it on a forum you frequent.
+You can help us to translate ImprovedTube into your language. Please, check [the wiki page](Translations).
 
 ### Donate
-We are volunteers. ImprovedTube is made out of love for our users. Your happiness is the currency of our hearts. We dare to keep ImprovedTube open-source and free, despite it is still a lot of work, that won't stop while YouTube releases updates.
+We are volunteers. ImprovedTube is made out of love for our users. Your happiness is the currency of our hearts. We dare to keep ImprovedTube open-source & free, despite it is still a lot of work, that won't stop while YouTube releases updates.
 
 * [Bitcoin](https://bitcoin.org/): 144kqL6nGEQtVL3QCdADY4EtduZ95Vu1pL
 * [Ethereum](https://ethereum.org/): 0xf6E03Ffa6B04c972C45c91D6Bc449Be81E1C527c
