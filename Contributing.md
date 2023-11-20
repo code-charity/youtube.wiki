@@ -13,11 +13,6 @@ You can help us to translate ImprovedTube. Please, check [the wiki page](Transla
 ### Donate
 We are volunteers. ImprovedTube is made out of love for our users. Your happiness is the currency of our hearts. We dare to keep ImprovedTube open-source & free, despite it is still a lot of work, that won't stop while YouTube releases updates.
 
-* [Bitcoin](https://bitcoin.org/): 144kqL6nGEQtVL3QCdADY4EtduZ95Vu1pL
-* [Ethereum](https://ethereum.org/): 0xf6E03Ffa6B04c972C45c91D6Bc449Be81E1C527c
-* [Stellar](https://www.stellar.org/): GC25BRDKV5HIJX4IZJXFNKG5PWEPZX56NZKTDJ5YCR4O6YY7Y3M2JL65
-* [BitcoinCash](https://www.bitcoincash.org/): qqseudey582dz72l23nspw0ch8ezlgty25jpqjdkun
-
 ### Development
 - [ ] [**Bugs, ordered by activity**](https://github.com/code-for-charity/ImprovedTube-for-YouTube/issues?q=label%3Abug+sort%3Acomments-desc+is%3Aopen+-label%3A_+)    <del> (also linked in [readme.md#to-do](https://github.com/code-for-charity/ImprovedTube-for-YouTube#-to-dolist) + precisely: [wiki/todo](https://github.com/code-for-charity/ImprovedTube-for-YouTube/wiki/Todo)  )</del> 
    - [ ] Advanced: [label:important]([https://github.com/code-for-charity/ImprovedTube-for-YouTube/labels/important](https://github.com/code-for-charity/ImprovedTube-for-YouTube/issues?q=is%3Aopen+label%3Aimportant+sort%3Aupdated-desc)) & Pinned issues (meaningful).   
