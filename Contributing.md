@@ -9,11 +9,11 @@ We need concise explanations  with .gifs /screenshots /videos. And content for T
 You can help us to translate ImprovedTube. Please, check [the wiki page](Translations).
 
 ### Test
-You can help us by [logging](https://github.com/code-charity/youtube/issues/new?assignees=&labels=Bug%2C+Feature+request%2C+good+first+issue%2C+help+wanted%2C+up-for-grabs&projects=&template=bug_report.md&title=) any [bugs](https://github.com/code-charity/youtube/issues?q=is%3Aissue+is%3Aopen+label%3ABug+sort%3Acomments-desc) you find. (As a small team, prioritization is critical, so knowing which issues are impactful for many users or not can help us.) <i>
+You can help us by [logging](https://github.com/code-charity/youtube/issues/new?assignees=&labels=Bug%2C+Feature+request%2C+good+first+issue%2C+help+wanted%2C+up-for-grabs&projects=&template=bug_report.md&title=) any [bugs](https://github.com/code-charity/youtube/issues?q=is%3Aissue+is%3Aopen+label%3ABug+sort%3Acomments-desc) you find. (As a small team, prioritization is critical, so knowing which issues are impactful for many users or not can help us.) <i> 
 - BTW, you can check an extension in incognito mode ( chrome://extensions `details` or  chrome://extensions/?id=bnomihfieiccainjcjblhegjgglakjdd) ) 
 - In some cases, we might compare the DOM YouTube gives you, by copying the whole `<html>` root element (includes all children), in the top left of Dev-Tools: <br> <img src="https://github.com/code-charity/youtube/assets/25022245/ab976601-516a-40ad-970a-a5dbfc490c06" height="90px">  (FireFox:) <img src="https://github.com/code-charity/youtube/assets/25022245/d5c2cd43-b77c-4c65-b9ba-cb6e85a18d9c" align="centered">
-    - (There are 2-3 different versions of this depending if you open a new window or clicked a link on YouTube. While the bug might not happen in each of these moments.)
-</i>
+    - (There are 2-3 different versions of this depending if you open a new window or clicked a link on YouTube. While the bug might not happen in each of these moments.)  </i>
+
 
 ### Donate
 We are volunteers. ImprovedTube is made out of love for our users. Your happiness is the currency of our hearts. We dare to keep ImprovedTube open-source & free, despite it is still a lot of work, that won't stop while YouTube releases updates.
