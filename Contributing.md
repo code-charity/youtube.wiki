@@ -69,6 +69,12 @@ year |  `yt-` amount |  `ytd-` amount
 ---
 
 ### GitHub in general:
-- Pull Requests by command-line: `gh pr create --base master --title "my PR" --body "fixing..."`   
-       - Alternatively:    `hub pull-request` acts as a wrapper for `git`) https://github.com/github/hub
-           - (Or if you hate all Pull Requests, we might allow you to make commits after a few PRs)
+
+- **Pull Requests by command-line:** `gh pr create --base master --title "my PR" --body "fixing..."`   
+  - Alternatively:    `hub pull-request` acts as a wrapper for `git`) https://github.com/github/hub
+     - (Or if you hate all Pull Requests, we might allow you to make commits after a few PRs)
+
+- **Reading issues in ranked/structured/rewarding way:** We can work on the top bugs, plans & wishes ordered by popularity
+   - For example: The bugs on top will be most important and/or half-solved <br> <img src="https://user-images.githubusercontent.com/25022245/192654556-63013b0d-9e44-488c-8176-c3ab44c66e73.png" height="500px">
+     - <i> also linked in our readme.md  - "tidy" could be first in the ToDo-List, besides it is last in the ToDo list requiring permission and assumming new contributors reading it, while repeat-contributors tidy already. ) (You might also want to edit our Readme)
+
