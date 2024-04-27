@@ -18,14 +18,17 @@ You can help us by [logging](https://github.com/code-charity/youtube/issues/new?
 ### Donate
 We are volunteers. ImprovedTube is made out of love for our users. Your happiness is the currency of our hearts. We dare to keep ImprovedTube open-source & free, despite it is still a lot of work, that won't stop while YouTube releases updates.
 
-### Development
+## Development
+Welcome! inspiration: https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement & [#1881](https://github.com/code-charity/youtube/discussions/1881)  
+
 - [ ] [**Bugs, ordered by activity**](https://github.com/code-for-charity/ImprovedTube-for-YouTube/issues?q=label%3Abug+sort%3Acomments-desc+is%3Aopen+-label%3A_+)    <del> (also linked in [readme.md#to-do](https://github.com/code-for-charity/ImprovedTube-for-YouTube#-to-dolist) + precisely: [wiki/todo](https://github.com/code-for-charity/ImprovedTube-for-YouTube/wiki/Todo)  )</del> 
    - [ ] Advanced: [label:important]([https://github.com/code-for-charity/ImprovedTube-for-YouTube/labels/important](https://github.com/code-for-charity/ImprovedTube-for-YouTube/issues?q=is%3Aopen+label%3Aimportant+sort%3Aupdated-desc)) & Pinned issues (meaningful).   
      - [ ] Feature Requests (especially: [#Set-and-forget](https://github.com/code-for-charity/ImprovedTube-for-YouTube/issues?q=is%3Aopen+label%3A%22Set+%26+forget+%28automatic+feature%29%22+sort%3Aupdated-desc), [#Plan](https://github.com/code-for-charity/ImprovedTube-for-YouTube/issues?q=is%3Aopen+label%3A%22%F0%9F%A7%A9Plan+ready%22+sort%3Aupdated-desc), [#Unique](https://github.com/code-for-charity/ImprovedTube-for-YouTube/issues?q=is%3Aopen+label%3A%E2%9C%B0Unique+sort%3Aupdated-desc), [#Should be crowdsourced](https://github.com/code-for-charity/ImprovedTube-for-YouTube/issues?q=is%3Aopen+sort%3Aupdated-desc+label%3A%22Should+be+crowdsourced%22), ... )
 
-- Use our locale.py to add / change the human language in the extension
+more:
+- Check our locale.py to add / change the human language in the extension. And build.py if your edit requires a difference in one browser.
 
-   - [Updating the name or value of a feature of option in our menu? ‐ Import people's old storage!](https://github.com/code-charity/youtube/wiki/Updating-the-name-or-value-of-a-feature-of-option-in-our-menu%3F-%E2%80%90-Import-people's-old-storage!) 
+- [Updating the name or value of a feature of option in our menu? ‐ Import people's old storage!](https://github.com/code-charity/youtube/wiki/Updating-the-name-or-value-of-a-feature-of-option-in-our-menu%3F-%E2%80%90-Import-people's-old-storage!) 
 
 - We have some [global variables & regex](https://github.com/code-charity/youtube/blob/bdc9e0ea6d8113d3514ef22f8657473ae9622032/js%26css/web-accessible/core.js)
 
@@ -35,7 +38,7 @@ We are volunteers. ImprovedTube is made out of love for our users. Your happines
 
 - We [react to settings changing immediately](https://github.com/code-charity/youtube/blob/bdc9e0ea6d8113d3514ef22f8657473ae9622032/js%26css/web-accessible/core.js#L168), so that we can call the feature before the next page-reload (or possibly an introductiory animation, or undoing a feature that's switched off)   
 
-## Developer convenience (/Efficiency /Methods)
+### Developer convenience (/Efficiency /Methods)
  - **Testing Browser-Extension changes with 1 click**: [Extension Reloader](https://chrome.google.com/webstore/detail/extensions-reloader/fimgfedafeadlieiabdeeaodndnlbhid) & enable the option to reload the current tab too & set a nice shortcut like `alt`+`E` chrome://extensions/shortcuts <br>
    - Alternatively fully automatic: https://github.com/rubenspgcavalcante/webpack-extension-reloader 
  - [ ] [Build script](https://github.com/code-for-charity/ImprovedTube-for-YouTube/blob/master/py/building%20for%20browser%20stores.md) (old) 
