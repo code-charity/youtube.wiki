@@ -3,7 +3,7 @@
 
 [1) Contributing without code](https://github.com/code-for-charity/ImprovedTube-for-YouTube/wiki/Contributing#without-code)
 <br>
- [2) Development & Convenience/Efficiency](https://github.com/code-for-charity/ImprovedTube-for-YouTube/wiki/Contributing#Development) <br><br>
+ [2) Development (+Convenience)](https://github.com/code-for-charity/ImprovedTube-for-YouTube/wiki/Contributing#Development) <br><br>
  [are you a beginner developer?](https://github.com/code-charity/youtube/issues/1817)
 
  3) Documentation for users [missing] 
