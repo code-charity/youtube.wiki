@@ -36,7 +36,7 @@ more:
 
 - We have our extension popup's GUI & re-purposable functions in our little library [Satus.js](https://github.com/code-charity/SATUS) 
 
-- We [react to settings changing immediately](https://github.com/code-charity/youtube/blob/bdc9e0ea6d8113d3514ef22f8657473ae9622032/js%26css/web-accessible/core.js#L168), so that we can call the feature before the next page-reload (or possibly an introductiory animation, or undoing a feature that's switched off)   
+- We [react to user changes of settings immediately](https://github.com/code-charity/youtube/blob/bdc9e0ea6d8113d3514ef22f8657473ae9622032/js%26css/web-accessible/core.js#L168), so that we can call the feature before the next page-reload (or possibly an introductory animation and "farewell-animation too when removing something?)
 
 ### Developer convenience (/Efficiency /Methods)
  - **Testing Browser-Extension changes with 1 click**: [Extension Reloader](https://chrome.google.com/webstore/detail/extensions-reloader/fimgfedafeadlieiabdeeaodndnlbhid) & enable the option to reload the current tab too & set a nice shortcut like `alt`+`E` chrome://extensions/shortcuts <br>
