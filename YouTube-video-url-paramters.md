@@ -1,3 +1,6 @@
+(these can help us to make some features in demand, such as buffer settings
+or to provide fallback methods for other features, to make them more failproof/futureproof)
+
 parameter | explanation | a Value | Value/s 
 --- | --- | --- | ---
 rbuf |  Buffer size |  1000 | 0, 10000
