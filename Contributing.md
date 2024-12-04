@@ -30,7 +30,7 @@ Welcome! Some inspiration Pinned issues, Roadmap, https://developer.mozilla.org/
 ## Adding a feature:
 - Add a UI element in the [menu](https://github.com/code-charity/youtube/tree/master/menu/skeleton-parts)
 - To add a name edit our [English locale.py](https://github.com/code-charity/youtube/blob/master/_locales/en/messages.json) (at least)(other languages setting will check the English one at need). 
-- Our functions usually start checking ImprovedTube.storage to check if a corresponding feature or toggle is enabled. Initially loaded through the Browser API.  
+- Our functions usually start checking ImprovedTube.storage to check if a corresponding feature or toggle is enabled. (ImprovedTube.storage is loaded at the start of our JS)  
   - <i> We put all enabled features in every DOM to (as attributes of the <html> element this works before the page even loaded). However this is just an option and CSS can mostly / primarily depend on JS injections, since Browsers might process CSS rules from right to left.) </i>
  
 - We [react to user changes of settings immediately](https://github.com/code-charity/youtube/blob/bdc9e0ea6d8113d3514ef22f8657473ae9622032/js%26css/web-accessible/core.js#L168), so that we can call the feature before the next page-reload _(or possibly an introductory animation if you will (or "farewell-animation too when removing something.))_
