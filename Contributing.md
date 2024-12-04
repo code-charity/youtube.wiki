@@ -41,9 +41,9 @@ Welcome! (Some inspiration Pinned issues, https://developer.mozilla.org/en-US/do
 
 - if your edit requires a difference in one browser: Add to our build.py. 
 
+---
+
 Updating the name or value of a feature of option in our menu?: [Import people's old storage!](https://github.com/code-charity/youtube/wiki/Updating-the-name-or-value-of-a-feature-of-option-in-our-menu%3F-%E2%80%90-Import-people's-old-storage!) 
-
-
 
 ### Developer convenience (/Efficiency /Methods)
  - **Testing Browser-Extension changes with 1 click**: [Extension Reloader](https://chrome.google.com/webstore/detail/extensions-reloader/fimgfedafeadlieiabdeeaodndnlbhid) & enable the option to reload the current tab too & set a nice shortcut like `alt`+`E` chrome://extensions/shortcuts <br>
