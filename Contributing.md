@@ -26,12 +26,12 @@ Welcome! (Some inspiration Pinned issues, https://developer.mozilla.org/en-US/do
      - [ ] Feature Requests (especially: [#Set-and-forget](https://github.com/code-for-charity/ImprovedTube-for-YouTube/issues?q=is%3Aopen+label%3A%22Set+%26+forget+%28automatic+feature%29%22+sort%3Aupdated-desc), [#Plan](https://github.com/code-for-charity/ImprovedTube-for-YouTube/issues?q=is%3Aopen+label%3A%22%F0%9F%A7%A9Plan+ready%22+sort%3Aupdated-desc), [#Unique](https://github.com/code-for-charity/ImprovedTube-for-YouTube/issues?q=is%3Aopen+label%3A%E2%9C%B0Unique+sort%3Aupdated-desc), [#Should be crowdsourced](https://github.com/code-for-charity/ImprovedTube-for-YouTube/issues?q=is%3Aopen+sort%3Aupdated-desc+label%3A%22Should+be+crowdsourced%22), ... )
 
 ## Adding a feature:
-- Edit our english locale.py to add / change the human language in the extension. 
-
-- All our functions depend on variables set by our toggles and called through chrome API, but we already store them as ImprovedTube.storage 
-  - <i> and we store all enabled features as CSS attributes too (of the <html> element). However this is just an option and most of all CSS should primarily depend JS or both) </i>
+- Add a UI element in the [menu](https://github.com/code-charity/youtube/tree/master/menu/skeleton-parts)
+- To add a name edit our [English locale.py](https://github.com/code-charity/youtube/blob/master/_locales/en/messages.json) (at least)(other languages setting will check the English one at need). 
+- Our functions usually start checking ImprovedTube.storage to check if a corresponding feature or toggle is enabled. Initially loaded through the Browser API.  
+  - <i> We put all enabled features in every DOM to (as attributes of the <html> element this works before the page even loaded). However this is just an option and CSS can mostly / primarily depend on JS injections, since Browsers might process CSS rules from right to left.) </i>
  
-- We [react to user changes of settings immediately](https://github.com/code-charity/youtube/blob/bdc9e0ea6d8113d3514ef22f8657473ae9622032/js%26css/web-accessible/core.js#L168), so that we can call the feature before the next page-reload (or possibly an introductory animation and "farewell-animation too when removing something?)
+- We [react to user changes of settings immediately](https://github.com/code-charity/youtube/blob/bdc9e0ea6d8113d3514ef22f8657473ae9622032/js%26css/web-accessible/core.js#L168), so that we can call the feature before the next page-reload _(or possibly an introductory animation if you will (or "farewell-animation too when removing something.))_
 
 - We have some [global variables & regex](https://github.com/code-charity/youtube/blob/bdc9e0ea6d8113d3514ef22f8657473ae9622032/js%26css/web-accessible/core.js)
 
