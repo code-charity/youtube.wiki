@@ -18,7 +18,9 @@ You can help us by [logging](https://github.com/code-charity/youtube/issues/new?
 We are volunteers. ImprovedTube is made out of love for our users. Your happiness is the currency of our hearts. We dare to keep ImprovedTube open-source & free, despite it is still a lot of work, that won't stop while YouTube releases updates.
 
 # Development  
-Welcome! Some inspiration: Pinned issues, Roadmap, [#1881](https://github.com/code-charity/youtube/discussions/1881), [to do](https://github.com/code-for-charity/ImprovedTube-for-YouTube/wiki/Todo, [HTMLMediaElement](https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement) ) 
+Welcome! **Some inspiration:** Pinned issues, Roadmap, [#1881](https://github.com/code-charity/youtube/discussions/1881), [to do](https://github.com/code-for-charity/ImprovedTube-for-YouTube/wiki/Todo), [HTMLMediaElement](https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement) 
+
+----
 
 - [ ] [**Bugs, ordered by activity**](https://github.com/code-for-charity/ImprovedTube-for-YouTube/issues?q=label%3Abug+sort%3Acomments-desc+is%3Aopen+-label%3A_+)   
    - [ ] Advanced: [label:important]([https://github.com/code-for-charity/ImprovedTube-for-YouTube/labels/important](https://github.com/code-for-charity/ImprovedTube-for-YouTube/issues?q=is%3Aopen+label%3Aimportant+sort%3Aupdated-desc)) & Pinned issues (meaningful).   
