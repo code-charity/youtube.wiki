@@ -47,7 +47,7 @@ Welcome! **Some inspiration:** Pinned issues, Roadmap, [#1881](https://github.co
 
 Updating the name or value of a feature of option in our menu?: [Import people's old storage!](https://github.com/code-charity/youtube/wiki/Updating-the-name-or-value-of-a-feature-of-option-in-our-menu%3F-%E2%80%90-Import-people's-old-storage!) 
 
-## Developer convenience (/Efficiency /Methods)
+## Browser Extension Developer convenience (/Efficiency /Methods)
  - **Testing Browser-Extension changes with 1 click**: [Extension Reloader](https://chrome.google.com/webstore/detail/extensions-reloader/fimgfedafeadlieiabdeeaodndnlbhid) & enable the option to reload the current tab too & set a nice shortcut like `alt`+`E` chrome://extensions/shortcuts <br>
    - Alternatively fully automatic: https://github.com/rubenspgcavalcante/webpack-extension-reloader 
  - [ ] [Build script](https://github.com/code-for-charity/ImprovedTube-for-YouTube/blob/master/py/building%20for%20browser%20stores.md) (old) 
@@ -55,13 +55,17 @@ Updating the name or value of a feature of option in our menu?: [Import people's
  
 - Depending what feature you work on : https://github.com/kdzwinel/DOMListenerExtension,  https://chrome.google.com/webstore/detail/visual-css-editor/cibffnhhlfippmhdmdkcfecncoaegdkh, https://chrome.google.com/webstore/detail/editthiscookie/fngmhnnpilhplaeedifhccceomclgfbg
 
-- **Q:** "Youtube runs up to 3 GUI versions at once, depending what account i use..."  
-   - **A:** "They might only test changes could be permanent."
-       - **Remedy**:  we always have the option to sensitively offer GUI on top of Youtube, instead of fiddling to integrate our's:   CSS position:fixed or sticky)
-
 ---
 
-  - <h4>"Debate: Predicting Youtube-DOM changes?"</h4>   The important CSS IDs (& pathes) _should_ stay the same in all current & future YouTube.  <br> Yet, we _could_ predict how Youtube might be renaming some still...  An Extension could even search for new names if old ones disappear. More over, regEx can be cheap & even CSS allows some wildcards / 'regular expressions'  *= ^= $= <br> 
+<h4> Debate: Youtube is changing too much </h4>
+
+- You might get different [Youtube experiments](https://github.com/code-charity/youtube/issues/2251), depending if you are logged in or not.
+- (General remedy: We always have the option to sensitively offer GUI on top of Youtube, instead of fiddling to integrate our's:   CSS position:fixed or sticky)
+
+<h4> Debate: Predicting Youtube-DOM changes?</h4>   
+
+
+The important CSS IDs (& pathes) _should_ stay the same in all current & future YouTube.  <br> Yet, we _could_ predict how Youtube might be renaming some still...  An Extension could even search for new names if old ones disappear. More over, regEx can be cheap & even CSS allows some wildcards / 'regular expressions'  *= ^= $= <br> 
 
     - An editor to compare 3 Versions: [Download](https://web.archive.org/web/20181221013311/http://coodesoft.com/)  ([Alternatives@Wikipedia](https://en.wikipedia.org/wiki/Comparison_of_file_comparison_tools#Compare_features))  <br> (Some YouTube versions:  [archive.org/2021/youtube](https://web.archive.org/web/20211110155759id_/https://www.youtube.com/watch?v=jNQXAC9IVRw), [2020](https://web.archive.org/web/20201110155759id_/https://www.youtube.com/watch?v=jNQXAC9IVRw), [2019](https://web.archive.org/web/20191110155759id_/https://www.youtube.com/watch?v=jNQXAC9IVRw)) <br> <img width="550" src="https://camo.githubusercontent.com/c080b592e64dd16196cee0a1e22f0327678cf5292aa18fa7e5b9c43d2ec76bb0/68747470733a2f2f7765622e617263686976652e6f72672f7765622f3230313731303136303232363238696d5f2f687474703a2f2f636d70702e636f6f6465736f66742e636f6d2f6173736574732f696d616765732f436f6d706172652b2b5f337761795f6d657267652e706e67">
     -  names over time, considering amounts 1. view-source 2. DevTools (logged-in)
