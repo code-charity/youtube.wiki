@@ -57,17 +57,19 @@ Updating the name or value of a feature of option in our menu?: [Import people's
 
 ---
 
-<h4> Debate: Youtube is changing too much </h4>
+<h4> Debate: "Youtube is changing too much" </h4>
 
 - You might get different [Youtube experiments](https://github.com/code-charity/youtube/issues/2251), depending if you are logged in or not.
 - (General remedy: We always have the option to sensitively offer GUI on top of Youtube, instead of fiddling to integrate our's:   CSS position:fixed or sticky)
 
-<h4> Debate: Predicting Youtube-DOM changes?</h4>   
+<h4> Debate: "Predicting Youtube-DOM changes?"</h4>   
 
+The important CSS IDs (& pathes) _should_ stay the same in all current & future YouTube.  <br> Yet, we _could_ predict how Youtube might be renaming some still... We can even search for new names when old ones disappear. JS regEx are efficient! 
+Optionally extensions can apply to include files with changing names/rules in the repo or so, without requiring to have a new version approved. So we could use any language and react instantly server side.  ( CSS can't do regEx, besides *= ^= $= )
 
-The important CSS IDs (& pathes) _should_ stay the same in all current & future YouTube.  <br> Yet, we _could_ predict how Youtube might be renaming some still...  An Extension could even search for new names if old ones disappear. More over, regEx can be cheap & even CSS allows some wildcards / 'regular expressions'  *= ^= $= <br> 
+<br> 
 
-    - An editor to compare 3 Versions: [Download](https://web.archive.org/web/20181221013311/http://coodesoft.com/)  ([Alternatives@Wikipedia](https://en.wikipedia.org/wiki/Comparison_of_file_comparison_tools#Compare_features))  <br> (Some YouTube versions:  [archive.org/2021/youtube](https://web.archive.org/web/20211110155759id_/https://www.youtube.com/watch?v=jNQXAC9IVRw), [2020](https://web.archive.org/web/20201110155759id_/https://www.youtube.com/watch?v=jNQXAC9IVRw), [2019](https://web.archive.org/web/20191110155759id_/https://www.youtube.com/watch?v=jNQXAC9IVRw)) <br> <img width="550" src="https://camo.githubusercontent.com/c080b592e64dd16196cee0a1e22f0327678cf5292aa18fa7e5b9c43d2ec76bb0/68747470733a2f2f7765622e617263686976652e6f72672f7765622f3230313731303136303232363238696d5f2f687474703a2f2f636d70702e636f6f6465736f66742e636f6d2f6173736574732f696d616765732f436f6d706172652b2b5f337761795f6d657267652e706e67">
+ - An editor to compare 3 Versions: [Download](https://web.archive.org/web/20181221013311/http://coodesoft.com/)  ([Alternatives@Wikipedia](https://en.wikipedia.org/wiki/Comparison_of_file_comparison_tools#Compare_features))  <br> (Some YouTube versions:  [archive.org/2021/youtube](https://web.archive.org/web/20211110155759id_/https://www.youtube.com/watch?v=jNQXAC9IVRw), [2020](https://web.archive.org/web/20201110155759id_/https://www.youtube.com/watch?v=jNQXAC9IVRw), [2019](https://web.archive.org/web/20191110155759id_/https://www.youtube.com/watch?v=jNQXAC9IVRw)) <br> <img width="550" src="https://camo.githubusercontent.com/c080b592e64dd16196cee0a1e22f0327678cf5292aa18fa7e5b9c43d2ec76bb0/68747470733a2f2f7765622e617263686976652e6f72672f7765622f3230313731303136303232363238696d5f2f687474703a2f2f636d70702e636f6f6465736f66742e636f6d2f6173736574732f696d616765732f436f6d706172652b2b5f337761795f6d657267652e706e67">
     -  names over time, considering amounts 1. view-source 2. DevTools (logged-in)
 
  year  |  1. `yt-`  | 1. `ytd-` | 2. `yt-`  | 2. `ytd-` 
