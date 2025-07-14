@@ -75,7 +75,7 @@ We started labeling some discussions: [Knowledge Base](https://github.com/code-c
 The important CSS IDs (& pathes) _should_ stay the same in all current & future YouTube.  <br> Yet, we _could_ predict how Youtube might be renaming some still... We can even search for new names when old ones disappear. JS regEx are efficient! 
 Optionally extensions can apply to include files with changing names/rules in the repo or so, without requiring to have a new version approved. So we could use any language and react instantly server side.  ( CSS can't do regEx, besides *= ^= $= )
 
-  -  #### www.youtube.com variables' names' over time, considering amounts,  <br> 1. "view-source:" 2. DevTools (logged-in)
+  -  #### Amounts of www.youtube.com variables' names' over time  <br> 1. "view-source:" 2. DevTools (logged-in)
 
  year  |  1. `yt-`  | 1. `ytd-` | 2. `yt-`  | 2. `ytd-` 
 --- | --- | --- | --- | ---  
