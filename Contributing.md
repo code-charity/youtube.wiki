@@ -25,7 +25,7 @@ Welcome! **Some inspiration:** Pinned [issues](https://github.com/code-charity/y
 - [ ] [**Bugs, ordered by activity**](https://github.com/code-for-charity/ImprovedTube-for-YouTube/issues?q=label%3Abug+sort%3Acomments-desc+is%3Aopen+-label%3A_+)   
    - [ ] Advanced: [label:important]([https://github.com/code-for-charity/ImprovedTube-for-YouTube/labels/important](https://github.com/code-for-charity/ImprovedTube-for-YouTube/issues?q=is%3Aopen+label%3Aimportant+sort%3Aupdated-desc)) & Pinned issues (meaningful).   
      - [ ] Feature Requests (especially: [#Set-and-forget](https://github.com/code-for-charity/ImprovedTube-for-YouTube/issues?q=is%3Aopen+label%3A%22Set+%26+forget+%28automatic+feature%29%22+sort%3Aupdated-desc), [#Plan](https://github.com/code-for-charity/ImprovedTube-for-YouTube/issues?q=is%3Aopen+label%3A%22%F0%9F%A7%A9Plan+ready%22+sort%3Aupdated-desc), [#Unique](https://github.com/code-for-charity/ImprovedTube-for-YouTube/issues?q=is%3Aopen+label%3A%E2%9C%B0Unique+sort%3Aupdated-desc), [#Should be crowdsourced](https://github.com/code-for-charity/ImprovedTube-for-YouTube/issues?q=is%3Aopen+sort%3Aupdated-desc+label%3A%22Should+be+crowdsourced%22), ... )
-       - More Issue lists/sorted queries (in [readme.md#to-do#labels](https://github.com/code-charity/youtube?tab=readme-ov-file#-%EF%B8%8F-labels--). 
+       - More Issue lists/sorted queries (in [readme.md#to-do#labels](https://github.com/code-charity/youtube?tab=readme-ov-file#-%EF%B8%8F-labels--)). 
 ----
 ## Adding a feature:
 - Add a UI element in the [menu](https://github.com/code-charity/youtube/tree/master/menu/skeleton-parts)
@@ -39,9 +39,11 @@ Welcome! **Some inspiration:** Pinned [issues](https://github.com/code-charity/y
 
 - We [observe the DOM](https://github.com/code-charity/youtube/blob/bdc9e0ea6d8113d3514ef22f8657473ae9622032/js%26css/web-accessible/functions.js) for changes to apply features as soon as certain elements appear 
 
+- The extension does not work with data much yet: https://github.com/LuanRT/YouTube.js/issues/976 ([more specifically](https://github.com/code-charity/youtube/blob/7212cedadb644f522904b4dcff5cd28a89f35621/js%26css/web-accessible/www.youtube.com/player.js#L1720-L1757) )
+
 - We have our extension popup's GUI & re-purposable functions in our little library [Satus.js](https://github.com/code-charity/SATUS) 
 
-- if your edit requires a difference in one browser: Add to our build.py. 
+- (rare:) if your edit requires a difference in one browser: Add to our build.py. 
 
 ---
 
