@@ -49,7 +49,7 @@ Updating the name or value of a feature of option in our menu?: [Import people's
 
 ---
 
-We started labeling some discussions: [Knowledge Base](https://github.com/code-charity/youtube/issues?q=state%3Aopen%20label%3A%22Knowledge%20Base%20%2F%20Documentation%20for%20contributors%22))
+We started labeling some discussions: [Knowledge Base](https://github.com/code-charity/youtube/issues?q=label%3A%22Knowledge%20Base%20%2F%20Documentation%20for%20contributors%22)
 
 ---
 
