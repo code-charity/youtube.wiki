@@ -18,7 +18,7 @@ You can help us by [logging](https://github.com/code-charity/youtube/issues/new?
 We are volunteers. ImprovedTube is made out of love for our users. Your happiness is the currency of our hearts. We dare to keep ImprovedTube open-source & free, despite it is still a lot of work, that won't stop while YouTube releases updates.
 
 # Development  
-Welcome! **Some inspiration:** Pinned issues, Roadmap, [#1881](https://github.com/code-charity/youtube/discussions/1881), [to do](https://github.com/code-for-charity/ImprovedTube-for-YouTube/wiki/Todo), [HTMLMediaElement](https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement) 
+Welcome! **Some inspiration:** Pinned [issues](https://github.com/code-charity/youtube/issues), [labels](https://github.com/code-charity/youtube/labels?sort=count-desc),  [Roadmap](https://github.com/code-charity/youtube?tab=readme-ov-file#%EF%B8%8Froadmap), [#1881 collaborative structure](https://github.com/code-charity/youtube/discussions/1881) ([more specifically](https://github.com/code-charity/youtube/pull/2983#issuecomment-2942402379)), [HTMLMediaElement](https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement), ([to do](https://github.com/code-for-charity/ImprovedTube-for-YouTube/wiki/Todo)), 
 
 ----
 
@@ -47,6 +47,12 @@ Welcome! **Some inspiration:** Pinned issues, Roadmap, [#1881](https://github.co
 
 Updating the name or value of a feature of option in our menu?: [Import people's old storage!](https://github.com/code-charity/youtube/wiki/Updating-the-name-or-value-of-a-feature-of-option-in-our-menu%3F-%E2%80%90-Import-people's-old-storage!) 
 
+---
+
+We started labeling some discussions: [Knowledge Base](https://github.com/code-charity/youtube/issues?q=state%3Aopen%20label%3A%22Knowledge%20Base%20%2F%20Documentation%20for%20contributors%22))
+
+---
+
 ## Browser Extension Developer convenience (/Efficiency /Methods)
  - **Testing Browser-Extension changes with 1 click**: [Extension Reloader](https://chrome.google.com/webstore/detail/extensions-reloader/fimgfedafeadlieiabdeeaodndnlbhid) & enable the option to reload the current tab too & set a nice shortcut like `alt`+`E` chrome://extensions/shortcuts <br>
    - Alternatively fully automatic: https://github.com/rubenspgcavalcante/webpack-extension-reloader 
@@ -57,7 +63,7 @@ Updating the name or value of a feature of option in our menu?: [Import people's
 
 ---
 
-<h4> Debate: "Youtube is changing too much" </h4>
+<h4> Debate:"Youtube is changing too much" </h4>
 
 - You might get different [Youtube experiments](https://github.com/code-charity/youtube/issues/2251), depending if you are logged in or not.
 - (General remedy: We always have the option to sensitively offer GUI on top of Youtube, instead of fiddling to integrate our's:   CSS position:fixed or sticky)
