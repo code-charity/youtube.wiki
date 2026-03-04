@@ -18,36 +18,39 @@ You can help us by [logging](https://github.com/code-charity/youtube/issues/new?
     - (There are 2-3 different versions of this depending if you open a new window or clicked a link on YouTube. While the bug might not happen in each of these moments.)  </i>
 
 # Development  
-Welcome! **Some inspiration:** Pinned [issues](https://github.com/code-charity/youtube/issues), [labels](https://github.com/code-charity/youtube/labels?sort=count-desc),  [Roadmap](https://github.com/code-charity/youtube?tab=readme-ov-file#%EF%B8%8Froadmap), [#1881 collaborative structure](https://github.com/code-charity/youtube/discussions/1881) ([more specifically](https://github.com/code-charity/youtube/pull/2983#issuecomment-2942402379)), [HTMLMediaElement](https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement), ([to do](https://github.com/code-for-charity/ImprovedTube-for-YouTube/wiki/Todo)), 
+Welcome! <br>  **Some inspiration:** 
+ - Pinned [issues](https://github.com/code-charity/youtube/issues),  all [labels](https://github.com/code-charity/youtube/labels?sort=count-desc), ([HTMLMediaElement](https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement), etc.)  
+ - [**integration**](https://github.com/code-charity/youtube/pull/2983#issuecomment-2942402379) (Merging of repos; future collaborative structures) <br> 
+ - [**Global ideas**](https://github.com/code-charity/List-of-Ideas/discussions/2)
 
 ----
 
-- [ ] [**Bugs, ordered by activity**](https://github.com/code-for-charity/ImprovedTube-for-YouTube/issues?q=label%3Abug+sort%3Acomments-desc+is%3Aopen+-label%3A_+)   
-   - [ ] Advanced: [label:important]([https://github.com/code-for-charity/ImprovedTube-for-YouTube/labels/important](https://github.com/code-for-charity/ImprovedTube-for-YouTube/issues?q=is%3Aopen+label%3Aimportant+sort%3Aupdated-desc)) & Pinned issues (meaningful).   
-     - [ ] Feature Requests (especially: [#Set-and-forget](https://github.com/code-for-charity/ImprovedTube-for-YouTube/issues?q=is%3Aopen+label%3A%22Set+%26+forget+%28automatic+feature%29%22+sort%3Aupdated-desc), [#Plan](https://github.com/code-for-charity/ImprovedTube-for-YouTube/issues?q=is%3Aopen+label%3A%22%F0%9F%A7%A9Plan+ready%22+sort%3Aupdated-desc), [#Unique](https://github.com/code-for-charity/ImprovedTube-for-YouTube/issues?q=is%3Aopen+label%3A%E2%9C%B0Unique+sort%3Aupdated-desc), [#Should be crowdsourced](https://github.com/code-for-charity/ImprovedTube-for-YouTube/issues?q=is%3Aopen+sort%3Aupdated-desc+label%3A%22Should+be+crowdsourced%22), ... )
-       - More Issue lists/sorted queries (in [readme.md#to-do#labels](https://github.com/code-charity/youtube?tab=readme-ov-file#-%EF%B8%8F-labels--)). 
-----
-## Adding a feature:
-- Add a UI element in the [menu](https://github.com/code-charity/youtube/tree/master/menu/skeleton-parts)
-- To add a name edit our [English locale.py](https://github.com/code-charity/youtube/blob/master/_locales/en/messages.json) (at least)(other languages setting will check the English one at need). 
-- Our functions usually start checking ImprovedTube.storage to check if a corresponding feature or toggle is enabled. (ImprovedTube.storage is loaded at the start of our JS)  
-  - <i> We put all enabled features in every DOM to (as attributes of the <html> element this works before the page even loaded). However this is just an option and CSS can mostly / primarily depend on JS injections, since Browsers might process CSS rules from right to left.) </i>
+View [**Bugs, ordered by activity**](https://github.com/code-for-charity/ImprovedTube-for-YouTube/issues?q=label%3Abug+sort%3Acomments-desc+is%3Aopen+-label%3A_+)  or [label:important](https://github.com/code-for-charity/ImprovedTube-for-YouTube/issues?q=is%3Aopen+label%3Aimportant+sort%3Aupdated-desc). <br><br> Feature Requests may be ordered by: [#Set-and-forget](https://github.com/code-for-charity/ImprovedTube-for-YouTube/issues?q=is%3Aopen+label%3A%22Set+%26+forget+%28automatic+feature%29%22+sort%3Aupdated-desc), prepared [#Plan](https://github.com/code-for-charity/ImprovedTube-for-YouTube/issues?q=is%3Aopen+label%3A%22%F0%9F%A7%A9Plan+ready%22+sort%3Aupdated-desc), [#Unique](https://github.com/code-for-charity/ImprovedTube-for-YouTube/issues?q=is%3Aopen+label%3A%E2%9C%B0Unique+sort%3Aupdated-desc)ness or [#Should be crowdsourced](https://github.com/code-for-charity/ImprovedTube-for-YouTube/issues?q=is%3Aopen+sort%3Aupdated-desc+label%3A%22Should+be+crowdsourced%22), ...  <br><br> 
+We may use [priority lists](https://github.com/orgs/code-charity/projects?query=is%3Aopen) and [difficulty / complexity levels](https://github.com/code-charity/youtube/milestones) (which can be combined in queries). <br> More lists/queries: [readme.md#to-do#labels](https://github.com/code-charity/youtube?tab=readme-ov-file#-%EF%B8%8F-labels--) (https://github.com/code-charity/youtube/milestones). <br>
+
+### Adding a feature:
+- To add a name edit our [English locale.py](https://github.com/code-charity/youtube/blob/master/_locales/en/messages.json) (and optionally more languages). Please add all unique synonyms and the best keywords for search too.
+- Add a toggle or other UI element in the [menu](https://github.com/code-charity/youtube/tree/master/menu/skeleton-parts). 
+- ImprovedTube.storage will know if it is enabled (ImprovedTube.storage is loaded at the start of our JS)  
+   - This info is also available via CSS rules (We write the settings to the root <html> element, before the page loaded. <i> This is optional development convenience. Rare CSS may still only be injected depending on JS. Browsers may process CSS rules from right to left. In future we should use a rule engine like uBlock or integrate uBlock) </i>
  
-- We [react to user changes of settings immediately](https://github.com/code-charity/youtube/blob/bdc9e0ea6d8113d3514ef22f8657473ae9622032/js%26css/web-accessible/core.js#L168), so that we can call the feature before the next page-reload _(or possibly an introductory animation if you will (or "farewell-animation too when removing something.))_
-
 - We have some [global variables & regex](https://github.com/code-charity/youtube/blob/bdc9e0ea6d8113d3514ef22f8657473ae9622032/js%26css/web-accessible/core.js)
 
-- We [observe the DOM](https://github.com/code-charity/youtube/blob/bdc9e0ea6d8113d3514ef22f8657473ae9622032/js%26css/web-accessible/functions.js) for changes to apply features as soon as certain elements appear 
+more:
 
-- The extension does not work with data much yet: https://github.com/LuanRT/YouTube.js/issues/976 ([more specifically](https://github.com/code-charity/youtube/blob/7212cedadb644f522904b4dcff5cd28a89f35621/js%26css/web-accessible/www.youtube.com/player.js#L1720-L1757) )
+- The extension does not work with data much yet: https://github.com/LuanRT/YouTube.js/issues/976 ([...](https://github.com/code-charity/youtube/blob/7212cedadb644f522904b4dcff5cd28a89f35621/js%26css/web-accessible/www.youtube.com/player.js#L1720-L1757) )
 
-- We have our extension popup's GUI & re-purposable functions in our little library [Satus.js](https://github.com/code-charity/SATUS) 
+- We [observe the DOM](https://github.com/code-charity/youtube/blob/bdc9e0ea6d8113d3514ef22f8657473ae9622032/js%26css/web-accessible/functions.js) for changes to (re-)apply features as soon as certain elements appear.  (If necessary / Troubleshooting)
+
+- We have our extension popup's GUI / re-purposable functions in a little library [Satus.js](https://github.com/code-charity/SATUS) 
+
+- Optional: We react [if a feature is ever toggled off while on youtube](https://github.com/code-charity/youtube/blob/bdc9e0ea6d8113d3514ef22f8657473ae9622032/js%26css/web-accessible/core.js#L168), so that we can undo it still on the same page (or possibly show an introductory animation once enabled). Alternatively, if your feature adds a DOM element, please name that the same, so that we can remove it automatically (or for multiple Elements include the feature name).  
 
 - (rare:) if your edit requires a difference in one browser: Add to our build.py. 
 
 ---
 
-Updating the name or value of a feature of option in our menu?: [Import people's old storage!](https://github.com/code-charity/youtube/wiki/Updating-the-name-or-value-of-a-feature-of-option-in-our-menu%3F-%E2%80%90-Import-people's-old-storage!) 
+Updating the name of a feature or option in our menu? - [Import people's old storage!](https://github.com/code-charity/youtube/wiki/Updating-the-name-or-value-of-a-feature-of-option-in-our-menu%3F-%E2%80%90-Import-people's-old-storage!) 
 
 ---
 
