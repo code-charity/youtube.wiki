@@ -18,26 +18,22 @@ You can help us by [logging](https://github.com/code-charity/youtube/issues/new?
     - (There are 2-3 different versions of this depending if you open a new window or clicked a link on YouTube. While the bug might not happen in each of these moments.)  </i>
 
 # Development  
-Welcome! <br>  **Some inspiration:** 
- - Pinned [issues](https://github.com/code-charity/youtube/issues),  all [labels](https://github.com/code-charity/youtube/labels?sort=count-desc), ([HTMLMediaElement](https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement), etc.)  
- - [**integration**](https://github.com/code-charity/youtube/pull/2983#issuecomment-2942402379) (Merging of repos; future collaborative structures) <br> 
- - [**Global ideas**](https://github.com/code-charity/List-of-Ideas/discussions/2)
+Welcome! <br> **Some inspiration:** <br> Pinned [issues](https://github.com/code-charity/youtube/issues),  all [labels](https://github.com/code-charity/youtube/labels?sort=count-desc), ([HTMLMediaElement](https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement), etc.);   [**Integration**](https://github.com/code-charity/youtube/pull/2983#issuecomment-2942402379) (Merging of repos; future collaborative structures)  & [**Global ideas**](https://github.com/code-charity/List-of-Ideas/discussions/2)
 
-----
+---
 
-View [**Bugs, ordered by activity**](https://github.com/code-for-charity/ImprovedTube-for-YouTube/issues?q=label%3Abug+sort%3Acomments-desc+is%3Aopen+-label%3A_+)  or [label:important](https://github.com/code-for-charity/ImprovedTube-for-YouTube/issues?q=is%3Aopen+label%3Aimportant+sort%3Aupdated-desc). <br><br> Feature Requests may be ordered by: [#Set-and-forget](https://github.com/code-for-charity/ImprovedTube-for-YouTube/issues?q=is%3Aopen+label%3A%22Set+%26+forget+%28automatic+feature%29%22+sort%3Aupdated-desc), prepared [#Plan](https://github.com/code-for-charity/ImprovedTube-for-YouTube/issues?q=is%3Aopen+label%3A%22%F0%9F%A7%A9Plan+ready%22+sort%3Aupdated-desc), [#Unique](https://github.com/code-for-charity/ImprovedTube-for-YouTube/issues?q=is%3Aopen+label%3A%E2%9C%B0Unique+sort%3Aupdated-desc)ness or [#Should be crowdsourced](https://github.com/code-for-charity/ImprovedTube-for-YouTube/issues?q=is%3Aopen+sort%3Aupdated-desc+label%3A%22Should+be+crowdsourced%22), ...  <br><br> 
-We may use [priority lists](https://github.com/orgs/code-charity/projects?query=is%3Aopen) and [difficulty / complexity levels](https://github.com/code-charity/youtube/milestones) (which can be combined in queries). <br> More lists/queries: [readme.md#to-do#labels](https://github.com/code-charity/youtube?tab=readme-ov-file#-%EF%B8%8F-labels--). <br>
+You can view [**Bugs, ordered by activity**](https://github.com/code-for-charity/ImprovedTube-for-YouTube/issues?q=label%3Abug+sort%3Acomments-desc+is%3Aopen+-label%3A_+)  or [label:important](https://github.com/code-for-charity/ImprovedTube-for-YouTube/issues?q=is%3Aopen+label%3Aimportant+sort%3Aupdated-desc). <br> Feature Requests may be ordered by: [#Set-and-forget](https://github.com/code-for-charity/ImprovedTube-for-YouTube/issues?q=is%3Aopen+label%3A%22Set+%26+forget+%28automatic+feature%29%22+sort%3Aupdated-desc), prepared [#Plan](https://github.com/code-for-charity/ImprovedTube-for-YouTube/issues?q=is%3Aopen+label%3A%22%F0%9F%A7%A9Plan+ready%22+sort%3Aupdated-desc), [#Unique](https://github.com/code-for-charity/ImprovedTube-for-YouTube/issues?q=is%3Aopen+label%3A%E2%9C%B0Unique+sort%3Aupdated-desc)ness or [#Should be crowdsourced](https://github.com/code-for-charity/ImprovedTube-for-YouTube/issues?q=is%3Aopen+sort%3Aupdated-desc+label%3A%22Should+be+crowdsourced%22), ...  <br>
+We may use [priority lists](https://github.com/orgs/code-charity/projects?query=is%3Aopen) and [difficulty / complexity levels](https://github.com/code-charity/youtube/milestones) (which can be combined in queries). More lists/queries: [readme.md#to-do#labels](https://github.com/code-charity/youtube?tab=readme-ov-file#-%EF%B8%8F-labels--). <br>
 
-### Adding a feature:
+## Adding a feature:
 - To add a name edit our [English locale.py](https://github.com/code-charity/youtube/blob/master/_locales/en/messages.json) (and optionally more languages). Please add all unique synonyms and the best keywords for search too.
 - Add a toggle or other UI element in the [menu](https://github.com/code-charity/youtube/tree/master/menu/skeleton-parts). 
-- ImprovedTube.storage will know if it is enabled (ImprovedTube.storage is loaded at the start of our JS)  
-   - This info is also available via CSS rules (We write the settings to the root <html> element, before the page loaded. <i> This is optional development convenience. Rare CSS may still only be injected depending on JS. Browsers may process CSS rules from right to left. In future we should use a rule engine like uBlock or integrate uBlock) </i>
- 
-- We have some [global variables & regex](https://github.com/code-charity/youtube/blob/bdc9e0ea6d8113d3514ef22f8657473ae9622032/js%26css/web-accessible/core.js)
+- Find an appropriate spot to always run your feature from the DOM or at pageload, depending storage; <br> Name your feature's JS function the same as the toggle, but camelized, so that it is also called automatically when toggled ([1](https://github.com/code-charity/youtube/blob/6cde817714351735d900d6205043a7a0e88ec4b8/js%26css/extension/core.js#L276)), and the value set is passed to the function (mostly true or false, so that your JS can distinguish between a regular run, or any introduction on true, or undoing anything on the current page when toggled off, if ever.)
+- ImprovedTube.storage is a synced copy of chrome.storage, so that your feature can be called from web-accessible scripts too / from the DOM.  
+  - We also write all settings as attributes to the <html> element, to allow *CSS-only features*, active before the page loaded. ( <i> This is usually for your convenience. Timing might only mater for the background color. Rare or big CSS may still only be injected depending on JS. (CSS isn't free; Browsers may process CSS rules from right to left.) - In future we should also use a rule engine like uBlock, or integrates uBlock's free code for that. </i>)
 
 more:
-
+- We have some [global variables & regex](https://github.com/code-charity/youtube/blob/bdc9e0ea6d8113d3514ef22f8657473ae9622032/js%26css/web-accessible/core.js)
 - The extension does not work with data much yet: https://github.com/LuanRT/YouTube.js/issues/976 ([...](https://github.com/code-charity/youtube/blob/7212cedadb644f522904b4dcff5cd28a89f35621/js%26css/web-accessible/www.youtube.com/player.js#L1720-L1757) )
 
 - We [observe the DOM](https://github.com/code-charity/youtube/blob/bdc9e0ea6d8113d3514ef22f8657473ae9622032/js%26css/web-accessible/functions.js) for changes to (re-)apply features as soon as certain elements appear.  (If necessary / Troubleshooting)
