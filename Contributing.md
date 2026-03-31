@@ -28,7 +28,8 @@ We may use [priority lists](https://github.com/orgs/code-charity/projects?query=
 ## Adding a feature:
 - To add a name edit our [English locale.py](https://github.com/code-charity/youtube/blob/master/_locales/en/messages.json) (and optionally more languages). Please add all unique synonyms and the best keywords for search too.
 - Add a toggle or other UI element in the [menu](https://github.com/code-charity/youtube/tree/master/menu/skeleton-parts). 
-- Find the right spots to always run your feature (1. After pageload? During pageload prior to something? And 2. When youtube updates the page (Youtube is an SPA, single page application) <br> Call your feature depending storage (toggle activated) and name your feature's JS function the same as the toggle, but camelized - so that it is also called automatically when toggled ([1](https://github.com/code-charity/youtube/blob/6cde817714351735d900d6205043a7a0e88ec4b8/js%26css/extension/core.js#L276)). We pass the value set to the function (mostly the value _true_), so that your JS can distinguish between a regular run or optionally any introduction (on _true_), or undoing anything on the current page (on _false_, when toggled of, if ever.))
+- Find the right spots to always run your feature (1. After pageload? During pageload prior to something? And 2. When youtube updates the page (Youtube is an SPA, single page application). Call your feature depending storage (toggle activated) and name your feature's JS function the same as the toggle, but camelized - so that it is also called automatically when toggled ([1](https://github.com/code-charity/youtube/blob/6cde817714351735d900d6205043a7a0e88ec4b8/js%26css/extension/core.js#L276)). 
+  - We also pass the value set to the function (mostly the value _true_), so that your JS can distinguish between a regular run or optionally any introductory animation / confirmation (on _true_), or undoing anything on the current page (on _false_, when toggled off while on youtube, if ever.) If your feature adds a DOM element, please also name that the same, so that we can potentially remove it automatically (or for multiple Elements start with the feature's name). We might also monitor changes and [react outside feature code](https://github.com/code-charity/youtube/blob/bdc9e0ea6d8113d3514ef22f8657473ae9622032/js%26css/web-accessible/core.js#L168))
 - ImprovedTube.storage is a synced copy of chrome.storage, so that your feature can be called from web-accessible scripts too / from the DOM.  
   - We also write all settings as attributes to the <html> element, to allow *CSS-only features*, active before the page loaded. ( <i> This is usually for your convenience. Timing might only mater for the background color. Rare or big CSS may still only be injected depending on JS. (CSS isn't free; Browsers may process CSS rules from right to left.) - In future we should use a rule engine, to allow to set CSS and JS variables alike and crowdsources that (Specifically we should fork and integrate uBlock)
 
@@ -40,9 +41,7 @@ more:
 
 - We have our extension popup's GUI / re-purposable functions in a little library [Satus.js](https://github.com/code-charity/SATUS) 
 
-- Optional: We react [if a feature is ever toggled off while on youtube](https://github.com/code-charity/youtube/blob/bdc9e0ea6d8113d3514ef22f8657473ae9622032/js%26css/web-accessible/core.js#L168), so that we can undo it still on the same page (or possibly show an introductory animation once enabled). Alternatively, if your feature adds a DOM element, please name that the same, so that we can remove it automatically (or for multiple Elements include the feature name).  
-
-- (rare:) if your edit requires a difference in one browser: Add to our build.py. 
+- Rare: if your edit **requires** a difference in one browser: Add to our build.py. 
 
 ---
 
