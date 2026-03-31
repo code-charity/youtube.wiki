@@ -1,21 +1,21 @@
-### Spread the word
-What about telling friends, or [discussing](/code-charity/youtube/discussions) here (or on reddit, twitter, quora, etc.)
-And please let us know if you make/made a blog-post or video about us.
+### Spreading the word
+Please inform friends and people on reddit, twitter, quora, who look for something our features can do. 
+And [discuss](/code-charity/youtube/discussions) with us.  
+If you ever make a blog-post or video about our work, please tell us to link / feature it.
 
 ### Documentation
-We need concise explanations  with .gifs /screenshots /videos. And content for Tooltips in the app. (And invisible Tags & alternative names of the features for search, multi-language)
+We should have concise explanations for Tooltips. And use .gif's / screenshots / videos too in a fullpage documentation. And/or sometimes small detail .gif's inside the extension popup? - And (invisible) Tags & alternative names of the features for search (and in different languages).
 
 ### Translation
-You can help us to translate ImprovedTube. Please, check [the wiki page](Translations).
+You can help us to [translate](Translations) ImprovedTube. 
 
 ### Donate
-We are volunteers. ImprovedTube is made out of love for our users. Your happiness is the currency of our hearts. We dare to keep ImprovedTube open-source & free, despite it is still a lot of work, that won't stop while YouTube releases updates.
+We are volunteers. ImprovedTube is made with - or out of love for users. Your happiness is the currency of our hearts. We dare to keep ImprovedTube open-source & free, despite it is still a lot of work, that won't stop while YouTube releases updates.
 
 ## Test
-You can help us by [logging](https://github.com/code-charity/youtube/issues/new?assignees=&labels=Bug%2C+Feature+request%2C+good+first+issue%2C+help+wanted%2C+up-for-grabs&projects=&template=bug_report.md&title=) any [bugs](https://github.com/code-charity/youtube/issues?q=is%3Aissue+is%3Aopen+label%3ABug+sort%3Acomments-desc) you find. (As a small team, prioritization is critical, so knowing which issues are impactful for many users or not can help us.) <i> 
+You can help by [logging](https://github.com/code-charity/youtube/issues/new?assignees=&labels=Bug%2C+Feature+request%2C+good+first+issue%2C+help+wanted%2C+up-for-grabs&projects=&template=bug_report.md&title=) any [bugs](https://github.com/code-charity/youtube/issues?q=is%3Aissue+is%3Aopen+label%3ABug+sort%3Acomments-desc) you find. (As a small team, prioritization is critical, so knowing which issues are impactful for many users or not can help us.) <i> 
 - BTW, you can check an extension in incognito mode ( chrome://extensions `details` or  chrome://extensions/?id=bnomihfieiccainjcjblhegjgglakjdd) ) 
-- In some cases, we might compare the DOM YouTube gives you, by copying the whole `<html>` root element (includes all children), in the top left of Dev-Tools: <br> <img src="https://github.com/code-charity/youtube/assets/25022245/ab976601-516a-40ad-970a-a5dbfc490c06" height="90px">  (FireFox:) <img src="https://github.com/code-charity/youtube/assets/25022245/d5c2cd43-b77c-4c65-b9ba-cb6e85a18d9c" align="centered">
-    - (There are 2-3 different versions of this depending if you open a new window or clicked a link on YouTube. While the bug might not happen in each of these moments.)  </i>
+- In some cases, we might compare the DOM YouTube gives you, by copying the whole (`<html>` root element; including child elements; in the top left of Dev-Tools: <br> <img src="https://github.com/code-charity/youtube/assets/25022245/ab976601-516a-40ad-970a-a5dbfc490c06" height="90px">  (FireFox:) <img src="https://github.com/code-charity/youtube/assets/25022245/d5c2cd43-b77c-4c65-b9ba-cb6e85a18d9c" align="centered"> <br> There are different versions of this depending on, if you open a new window or clicked a link on YouTube and if you are logged in or not. </i>
 
 # Development  
 Welcome! <br> **Some inspiration:** <br> Pinned [issues](https://github.com/code-charity/youtube/issues),  all [labels](https://github.com/code-charity/youtube/labels?sort=count-desc), ([HTMLMediaElement](https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement), etc.);   [**Integration**](https://github.com/code-charity/youtube/pull/2983#issuecomment-2942402379) (Merging of repos; future collaborative structures)  & [**Global ideas**](https://github.com/code-charity/List-of-Ideas/discussions/2)
@@ -26,10 +26,10 @@ You can view [**Bugs, ordered by activity**](https://github.com/code-for-charity
 We may use [priority lists](https://github.com/orgs/code-charity/projects?query=is%3Aopen) and [difficulty / complexity levels](https://github.com/code-charity/youtube/milestones) (which can be combined in queries). More lists/queries: [readme.md#to-do#labels](https://github.com/code-charity/youtube?tab=readme-ov-file#-%EF%B8%8F-labels--). <br>
 
 ## Adding a feature:
-- To add a name edit our [English locale.py](https://github.com/code-charity/youtube/blob/master/_locales/en/messages.json) (and optionally more languages). Please add all unique synonyms and the best keywords for search too.
 - Add a toggle or other UI element in the [menu](https://github.com/code-charity/youtube/tree/master/menu/skeleton-parts). 
-- Find the right spots to always run your feature (1. After pageload? During pageload prior to something? And 2. When youtube updates the page (Youtube is an SPA, single page application). Call your feature depending storage (toggle activated) and name your feature's JS function the same as the toggle, but camelized - so that it is also called automatically when toggled ([1](https://github.com/code-charity/youtube/blob/6cde817714351735d900d6205043a7a0e88ec4b8/js%26css/extension/core.js#L276)). 
-  - We also pass the value set to the function (mostly the value _true_), so that your JS can distinguish between a regular run or optionally any introductory animation / confirmation (on _true_), or undoing anything on the current page (on _false_, when toggled off while on youtube, if ever.) If your feature adds a DOM element, please also name that the same, so that we can potentially remove it automatically (or for multiple Elements start with the feature's name). We might also monitor changes and [react outside feature code](https://github.com/code-charity/youtube/blob/bdc9e0ea6d8113d3514ef22f8657473ae9622032/js%26css/web-accessible/core.js#L168))
+  - To add a name edit our [English locale.py](https://github.com/code-charity/youtube/blob/master/_locales/en/messages.json) (and optionally more languages). Please add every (uniquely identifying) synonym you can think of and the best tags / keywords for search too.
+- Find the right spots to run your feature (1. After pageload? During pageload prior to something? And 2. When youtube updates the page (Youtube is an SPA, single page application). Call your feature depending storage (toggle activated) 
+   - Name your feature's JS function the same as the toggle, but camelized - so that we may be able to automate calling features (later). <br> Then your function is already also called automatically when set ([1](https://github.com/code-charity/youtube/blob/6cde817714351735d900d6205043a7a0e88ec4b8/js%26css/extension/core.js#L276)). We pass the value set to the function (mostly the value _true_), so that your JS can distinguish between a regular run or optionally any introductory animation / confirmation on _true_ (when it is enabled). Or undoing anything on the current page (on _false_, when toggled off while on youtube, if ever.)  <br> We might alternatively [react outside feature code](https://github.com/code-charity/youtube/blob/bdc9e0ea6d8113d3514ef22f8657473ae9622032/js%26css/web-accessible/core.js#L168)  <br> If your feature adds a DOM element, please also name that the same, so that we can potentially remove it automatically (or for multiple Elements start with the feature's name). )
 - ImprovedTube.storage is a synced copy of chrome.storage, so that your feature can be called from web-accessible scripts too / from the DOM.  
   - We also write all settings as attributes to the <html> element, to allow *CSS-only features*, active before the page loaded. ( <i> This is usually for your convenience. Timing might only mater for the background color. Rare or big CSS may still only be injected depending on JS. (CSS isn't free; Browsers may process CSS rules from right to left.) - In future we should use a rule engine, to allow to set CSS and JS variables alike and crowdsources that (Specifically we should fork and integrate uBlock)
 
